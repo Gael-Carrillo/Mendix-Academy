@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Módulo 3 - Comienza a crear tu aplicación</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.x/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand" href="#">Módulo 3 - Comienza a crear tu aplicación</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#objetivos">Objetivos de aprendizaje</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#siguienteFase">3.1 Siguiente fase</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#explorarStudio">3.2 Explorar Studio Pro</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#crearPaginaInicio">3.2.1 Crear página de inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#columnasFilas">3.3 Columnas y filas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#agregarColumnas">3.3.1 Agregar columnas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#botones">3.4 Botones</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#agregarBotones">3.4.1 Agregar botones</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#paginas">3.5 Páginas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#crearPaginas">3.5.1 Crear páginas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#vincularPaginas">3.5.2 Vincular páginas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#errores">3.6 Errores</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servidorEquipo">3.7 Servidor de equipo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#confirmarCambios">3.7.1 Confirmar cambios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#revisarTrabajo">3.8 Revisar trabajo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#resumen">3.9 Resumen</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#preguntas">3.10 Comprobación</a></li>
+                </ul>
+                <a class="btn btn-primary ms-lg-3" onclick="location.href='index.html'">Inicio</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido del Módulo 3 -->
+    <section id="modulo3" class="py-5">
+        <div class="container">
+            <h2 id="objetivos">Objetivos de aprendizaje</h2>
+            <p>Al finalizar este módulo, usted podrá:</p>
+            <ul>
+                <li>Reconocer los elementos de la interfaz de usuario de Mendix Studio Pro</li>
+                <li>Crear una página de inicio</li>
+                <li>Agregar columnas, filas y botones a una página</li>
+                <li>Crear páginas y vincularlas a botones</li>
+                <li>Analizar errores</li>
+                <li>Utilice Team Server para colaborar eficazmente con su equipo</li>
+                <li>Confirme sus cambios en Team Server y comparta su trabajo con su equipo</li>
+            </ul>
+            
+            <img src="img/Mtres.png"  alt="Descripción breve de la imagen" class="img-responsive img-hero img-shadow">
+            <hr>
+
+            <h2 id="siguienteFase">3.1 La siguiente fase: crear tu aplicación</h2>
+            <p>Ahora que hemos completado la fase <strong>de Captura</strong> con la definición de las Historias de Usuario y la creación del Wireframe, es hora de empezar a desarrollar nuestra aplicación. ¡Comencemos la fase <strong>de Desarrollo</strong>!</p>
+            
+            <h4>Planificación</h4>
+            <p>Las historias de usuario que acabas de importar ya han sido priorizadas por Jimmy durante el refinamiento. Recuerda que el objetivo es generar valor comercial rápidamente con historias más impactantes primero. Una vez que hayas identificado en qué historia empezar a trabajar, puedes profundizar en las tareas descritas para saber exactamente qué hacer.</p>
+            
+            <p>La primera historia de usuario de Jimmy es esta: <strong>«Como administrador, quiero poder acceder y gestionar fácilmente mis datos para poder gestionar mi empresa de forma más eficiente»</strong>. Este es un excelente punto de partida, ya que Jimmy puede empezar a transferir inmediatamente los datos más importantes de sus hojas de Excel a la aplicación. ¡Esta historia aporta mucho valor a Jimmy!</p>
+            
+            <p>Completar esta historia de usuario implicará las siguientes tareas:</p>
+            <ol>
+                <li>Tener una página de inicio que dé acceso a páginas donde se puede ver información.</li>
+                <li>Ajuste el diseño de la página de inicio para acomodar los botones que se crearán.</li>
+                <li>Añade los botones.</li>
+                <li>Añade las páginas a las que se vincularán los botones.</li>
+                <li>Vincula los botones a estas páginas que muestran la información en el sistema.</li>
+            </ol>
+
+            <hr>
+
+            <h2 id="explorarStudio">3.2 Explorar Mendix Studio Pro</h2>
+            <p>Tu primera tarea es crear una página de destino atractiva para la aplicación: ¡la página de inicio! Mendix Studio Pro es ideal para diseñar páginas responsivas e intuitivas gracias a su método de modelado WYSIWYG de arrastrar y soltar y a los patrones de diseño disponibles en Atlas UI.</p>
+            
+            <p>Vaya al panel de su aplicación en el Portal de Mendix y haga clic en <strong>Editar en Studio Pro</strong>.</p>
+            
+            <p>Si ya tiene instalado Mendix Studio Pro, se iniciará y le pedirá que <strong>abra la aplicación Team Server</strong>. Haga clic en <strong>Aceptar</strong> y la aplicación se cargará. Sin embargo, si no tiene instalado Mendix Studio Pro, aparecerá una ventana que le permitirá descargarlo e instalarlo. Continúe y, al terminar, abra su aplicación en Mendix Studio Pro como se detalla anteriormente. Para asegurarse de que tenga el mismo diseño de Mendix Studio Pro que el usado en este curso, haga clic en <strong>Ver</strong> en la esquina superior izquierda y luego <strong>en Restablecer diseño</strong>.</p>
+            
+            <h4>Interfaz de Mendix Studio Pro</h4>
+            <p>En la parte superior de Mendix Studio Pro se encuentra la barra de control. Estos son los menús y botones, de izquierda a derecha:</p>
+            <ul>
+                <li><strong>Archivo</strong>: abrir y cerrar documentos y proyectos</li>
+                <li><strong>Editar</strong>: todas las opciones relacionadas con la edición de archivos, la búsqueda de elementos en su proyecto y la configuración de sus preferencias.</li>
+                <li><strong>Ver</strong>: desde aquí, puede abrir todas las ventanas de herramientas disponibles</li>
+                <li><strong>Aplicación</strong>: funciones relacionadas con el directorio del proyecto y los paquetes de implementación</li>
+                <li><strong>Ejecutar</strong>: ejecuta y obtén una vista previa de tu aplicación</li>
+                <li><strong>Control de versiones</strong>: todas las funciones relacionadas con el trabajo con Team Server</li>
+                <li><strong>Idioma</strong>: administre la configuración del idioma y acceda a las operaciones del idioma</li>
+                <li><strong>Ayuda</strong>: acceso rápido a entornos de ayuda</li>
+                <li><strong>Triángulo verde</strong>: ejecuta tu aplicación localmente</li>
+                <li><strong>Plaza Roja</strong>: detén tu aplicación local</li>
+                <li><strong>Publicar</strong>: implementa tu aplicación en la nube</li>
+                <li><strong>Ver aplicación</strong>: ejecuta tu aplicación</li>
+                <li><strong>Burbuja de chat</strong>: abre el panel de la aplicación en el Portal de Mendix</li>
+                <li><strong>Carrito de compras</strong>: abre el Marketplace dentro de Studio Pro</li>
+                <li><strong>Imagen de perfil</strong>: proporciona acceso al Portal de Mendix y al botón de cierre de sesión</li>
+            </ul>
+            
+            <p>En el lado izquierdo de Studio Pro se encuentran el <strong>Explorador de Aplicaciones</strong> y <strong>el Explorador de Páginas</strong>. El Explorador de Aplicaciones permite acceder a todos los recursos de la aplicación (páginas, microflujos y navegación, por ejemplo). El Explorador de Páginas permite ver todos los elementos de la página y su estructura al editarla.</p>
+            
+            <p>El centro de Mendix Studio Pro es el <strong>Editor</strong>. Aquí es donde crearás todos tus recursos, que se abrirán en pestañas como un navegador web. Permite escribir, arrastrar y soltar, hacer clic, doble clic, clic derecho y atajos de teclado estándar como copiar, pegar, deshacer y rehacer.</p>
+            
+            <p>A la derecha se encuentran los paneles <strong>Propiedades</strong> y Caja <strong>de herramientas</strong>. En la Caja de herramientas encontrará los elementos que puede arrastrar al editor. El panel Propiedades mostrará y permitirá editar los detalles de cualquier elemento al que haga clic dentro del editor.</p>
+            
+            <p>En la parte inferior, encontrarás la pestaña <strong>"Cambios"</strong>, <strong>"Errores"</strong> y <strong>"Bot de Mejores Prácticas"</strong>. La pestaña "Cambios" mostrará los cambios realizados en la app desde la última sincronización. La pestaña "Errores" mostrará en tiempo real si hay alguna configuración incorrecta que impida que la app se ejecute. Si haces doble clic en un mensaje de error, Studio Pro abrirá la página o microflujo correspondiente y señalará el origen del error. Además, "Bot de Mejores Prácticas" es un bot virtual inteligente para codesarrolladores que te ayuda a mejorar el rendimiento de tu app, avisándote si realizas alguna acción que pueda afectar su rendimiento.</p>
+
+            <hr>
+
+            <h2 id="crearPaginaInicio">3.2.1 Crea la página de inicio de tu aplicación</h2>
+            <p>Desde la página de inicio, Jimmy podrá acceder fácilmente a las páginas que desee. La página de inicio define el tono del diseño del resto de la aplicación, por lo que queremos asegurarnos de que tenga un aspecto profesional.</p>
+            
+            <ol>
+                <li>Primero, para mostrar el progreso en la <strong>página del Tablero</strong>, configure la primera historia como <strong>En progreso</strong> arrastrándola y soltándola en la <strong>fila "En progreso"</strong>. También puede cambiar el estado de una historia haciendo clic en la tarjeta de la historia y modificando el menú desplegable <strong>"Estado"</strong>.</li>
+                <li>Ahora regresa a Studio Pro para empezar a trabajar en la página de inicio. Cambia el título principal de la página que dice <strong>"Inicio"</strong> a <em>"Gestión de Capacitación de LearnNow"</em>. Puedes abrir la ventana de edición que se muestra a continuación haciendo doble clic donde dice "Inicio". (Si no tienes la página de inicio abierta en el editor, puedes abrirla yendo al Explorador de Aplicaciones y haciendo doble clic en "Inicio_Web").</li>
+            </ol>
+
+            <hr>
+
+            <h2 id="columnasFilas">3.3 Columnas y filas</h2>
+            <p>¡Ya has creado la página de inicio de la app LearnNow! Antes de añadir los botones del wireframe de Jimmy, debes estructurar la página de inicio para que quepan estos botones. Para ello, usarás <strong>widgets</strong>.</p>
+            
+            <h4>Widgets</h4>
+            <p>Los widgets son cualquier elemento que se obtiene de la caja de herramientas y se coloca en una página de Mendix. El título de la página de inicio que acabas de editar es un widget. Los botones también lo son. Hay muchos tipos diferentes que realizan diversas funciones y están agrupados en diferentes secciones dentro de la caja de herramientas. Para crear esta página de inicio, usarás un tipo de widget de Estructura llamado <strong>cuadrícula de Diseño</strong>, así como algunos <strong>botones</strong>.</p>
+            
+            <h4>Cuadrícula de diseño</h4>
+            <p>La cuadrícula de diseño es un widget que estructura espacialmente tus páginas. Consiste en una o más filas, y cada fila contiene una o más columnas. Puedes configurar cuántas filas y columnas tiene cada una. Las filas se mostrarán verticalmente y cada fila ocupará el mismo espacio vertical que la columna más grande. No hay límite para la cantidad de filas que puede tener una cuadrícula de diseño, pero las columnas tienen ciertas reglas.</p>
+            
+            <p>Las columnas se muestran horizontalmente y su tamaño se puede personalizar. Hay tres opciones: <strong>Autoajuste</strong>, <strong>Autorelleno</strong> y <strong>Manual</strong>.</p>
+            <ul>
+                <li>La configuración automática reducirá (Ajustar) o expandirá (Rellenar) el espacio en blanco de la columna tanto como sea posible, dependiendo de dónde se encuentre o de lo que contenga. ¡Experimenta! Para la página de inicio de Jimmy, usarás la configuración manual.</li>
+                <li>En el modo manual, puede crear un máximo de 12 columnas. Cada columna debe tener un peso entre 1 y 12, que indica el espacio horizontal que ocupará. Un peso de 12 significa que la columna ocupará todo el ancho de la fila. Un peso de 6 ocupará la mitad. El peso total de una fila no puede superar los 12, pero puede tener un peso total inferior a 12. Al hacerlo, el contenido se desplazará hacia la izquierda.</li>
+            </ul>
+            
+            <h4>Páginas responsivas</h4>
+            <p>Al diseñar páginas, es posible que veas tres botones en la parte superior central de la pantalla que te permiten ver la aplicación como si estuvieras usando una computadora de escritorio, una tableta o un dispositivo móvil. Las páginas de Mendix se reconfiguran para adaptarse mejor a diferentes tamaños de pantalla y tipos de dispositivos. Esto se conoce como comportamiento <strong>responsivo</strong> y es una de las razones principales por las que Mendix es tan rápido y fácil de desarrollar. Solo necesitas diseñar una página una vez y funcionará de inmediato y se verá bien para todos los usuarios potenciales. Incluso puedes ir un paso más allá y personalizar las filas y columnas de cada configuración para que una sola página se vea exactamente como quieres en cada una.</p>
+            
+            <h4>Contenedores</h4>
+            <p>Una vez que haya creado las filas y columnas necesarias (lo hará pronto), puede comenzar a crear el contenido de la página agregando botones a la cuadrícula de diseño.</p>
+            
+            <p>Las cuadrículas de diseño son un tipo de widget <strong>contenedor</strong>. Se trata de una familia muy extensa de widgets cuyo propósito es, ¡lo adivinaste!, contener otros widgets. Agrupar widgets mediante contenedores tiene algunas ventajas. Los widgets agrupados pueden ser...</p>
+            <ul>
+                <li>Emocionado</li>
+                <li>Oculto</li>
+                <li>Estilizado</li>
+                <li>Alineado</li>
+            </ul>
+            <p>¡Todo a la vez! También puedes colocar contenedores dentro de otros contenedores. ¡Las posibilidades son infinitas!</p>
+            
+            <p>Sin embargo, ya tienes wireframes de Jimmy, así que deberías saber, en general, qué debe incluir la página de inicio y cómo debe verse. Revisa la información que debe contener la aplicación LearnNow:</p>
+            <ul>
+                <li>Los <strong>cursos</strong> que ofrece LearnNow</li>
+                <li>Los <strong>lugares</strong> donde se pueden realizar eventos de capacitación</li>
+                <li>Los <strong>profesores</strong> que trabajan para Jimmy</li>
+                <li>Los <strong>aprendices</strong> que se han inscrito y/o se inscribirán en los eventos de formación</li>
+            </ul>
+            
+            <p>Para cada uno de estos elementos, Jimmy desearía tener una página donde pueda gestionar la información (por ejemplo, para crear un nuevo curso o cambiar la dirección de correo electrónico de un alumno). Quiere que estas páginas sean accesibles directamente desde la página de inicio.</p>
+            
+            <p>Como puedes ver, la página de inicio necesita cuatro botones. Sin embargo, tu aplicación actualmente solo tiene una columna, no cuatro. ¡Vamos a solucionarlo!</p>
+
+            <hr>
+
+            <h2 id="agregarColumnas">3.3.1 Añade columnas a tu aplicación</h2>
+            <p>Para orientar los diferentes elementos necesarios en tu página de inicio, comenzarás utilizando columnas.</p>
+            
+            <ol>
+                <li>Ajusta la cuadrícula de diseño de los botones de la página de inicio. La página de inicio viene con uno preinstalado. Haz clic derecho donde dice <strong>"columna"</strong> y añade tres columnas más.</li>
+                <li>Ahora, ajustaremos la estructura de las columnas para tabletas. Actualmente, las columnas están en una fila horizontal, igual que en el diseño de escritorio, pero queremos que estén en una cuadrícula, como en el wireframe.</li>
+                <li>Haga doble clic en una columna y se abrirá la ventana <strong>Editar columna de cuadrícula de diseño</strong>. Seleccione <strong>Manual</strong> para el ancho de la tableta y configure el <strong>tamaño de la tableta</strong> en 6. Mantenga los demás campos con sus valores predeterminados. Repita estos pasos en las demás columnas.</li>
+                <li>Ahora haz clic en el botón <strong>de diseño de tableta</strong> en la parte superior central del editor.</li>
+                <li>Haz lo mismo con el diseño móvil. Cambia a la vista móvil y configura el <strong>ancho del teléfono</strong> en <strong>Manual</strong> y cada columna en <strong>12</strong>.</li>
+            </ol>
+            
+            <p>¡Una vez configurada tu cuadrícula, es hora de agregar botones!</p>
+
+            <hr>
+
+            <h2 id="botones">3.4 Botones</h2>
+            <p>Tras configurar el diseño de la página de inicio, es hora de completarlo y hacerlo útil. Puedes hacerlo creando botones, ya que quieres poder navegar a otras páginas desde la página de inicio. No importa que estas páginas aún no estén disponibles; las añadiremos después de crear los botones.</p>
+            
+            <p>Si exploras la sección de botones de la caja de herramientas, verás que hay muchos tipos diferentes para elegir. Sin embargo, son más similares entre sí de lo que parecen. De hecho, todos los botones son técnicamente el mismo tipo de widget (Botón de Acción). Un botón tiene una configuración llamada <strong>Al hacer clic</strong>: cada una de las variedades de botón simplemente tiene su Al hacer clic configurado para realizar una acción diferente, como abrir una página o eliminar algo. Cualquier tipo de botón se puede convertir en otro, y si no sabes inmediatamente qué quieres que haga un botón, siempre puedes empezar con el <strong>Botón</strong> básico, que tiene su Al hacer clic configurado en <strong>No hacer nada</strong>. De esta manera, no generará ningún error y puedes configurarlo para que haga algo más tarde. Comenzaremos con este enfoque.</p>
+
+            <hr>
+
+            <h2 id="agregarBotones">3.4.1 Añade botones a tu página de inicio</h2>
+            <p>Agregará botones arrastrándolos desde la caja de herramientas a su página y luego configurando sus propiedades.</p>
+            
+            <ol>
+                <li>Abra el panel de <strong>la Caja de herramientas</strong> y busque <strong>el botón</strong>. Si lo desea, puede acceder directamente a él mediante el campo de búsqueda de la Caja de herramientas. Arrástrelo y suéltelo en la primera columna de su página de inicio. Aparecerá una ventana emergente.</li>
+                <li>En la ventana emergente, cambie el título a <em>Cursos</em>.</li>
+                <li>Haga clic en <strong>Seleccionar</strong> junto al campo <strong>Icono</strong>. Seleccione <strong>"libro cerrado"</strong>. Luego, haga clic en <strong>Seleccionar</strong> y <strong>Aceptar</strong>.</li>
+                <li>Continúa y crea los otros tres botones:
+                    <ul>
+                        <li>Ubicaciones</li>
+                        <li>Profesores</li>
+                        <li>Aprendices</li>
+                    </ul>
+                    Añade también iconos a los demás botones. Puedes usar <strong>map-location-pin</strong>, <strong>user</strong> y <strong>graduation-hat</strong> si lo deseas. Si escribes sus nombres en el filtro de búsqueda, los encontrarás fácilmente.
+                </li>
+                <li>Ahora, haz que tus botones se vean más impactantes, ya que están en la página de inicio. Puedes aplicar <strong>estilos</strong> en la pestaña <strong>"Apariencia"</strong> de cualquier widget. Haz doble clic en el botón <strong>"Cursos"</strong>, selecciona la pestaña <strong>"Apariencia"</strong> y:
+                    <ul>
+                        <li>Establezca el tamaño en <strong>Grande</strong></li>
+                        <li>Establecer <strong>el ancho completo</strong> en <strong>Sí</strong></li>
+                    </ul>
+                </li>
+                <li>Repite el proceso con los otros tres botones.</li>
+                <li>¡Continúa y cambia los diseños para ver cómo se ve en tabletas y dispositivos móviles también!</li>
+            </ol>
+            
+            <h4>Ahorro</h4>
+            <p>El trabajo inicial en la página de inicio está completo. Antes de continuar, asegúrese de guardar su trabajo. Si aún no lo ha hecho, <strong>guarde</strong> la página de inicio yendo a <strong>Archivo</strong> > <strong>Guardar todo</strong>. (Ctrl + S también funciona). Studio Pro funciona igual que la mayoría de los programas de PC con los que quizás esté familiarizado. Cuando realiza cambios en la pantalla, no se guardan hasta que los guarde manualmente. Sin embargo, Studio Pro guardará automáticamente sus documentos en muchas situaciones diferentes, como al cerrar Studio Pro, ejecutar su aplicación, sincronizarla con la nube, cerrar una pestaña y algunas otras acciones. Como puede imaginar, generalmente no es necesario guardar manualmente, pero asegúrese de hacerlo de vez en cuando en caso de que su computadora se bloquee o se quede sin energía. Este es el escenario más probable donde se puede perder el trabajo no guardado.</p>
+
+            <hr>
+
+            <h2 id="paginas">3.5 Páginas</h2>
+            <p>¡La primera tarea de la primera historia de usuario está completa! Puede que ahora parezca lento, pero el ritmo se acelerará una vez que hayas construido una base sólida de los conceptos básicos de Mendix.</p>
+            
+            <p>La siguiente tarea en la historia de usuario es crear botones en la página de inicio que dirigan a las páginas donde Jimmy puede ver y gestionar toda la información necesaria para planificar eventos de capacitación. En este paso, crearás las cuatro páginas para los datos raíz y vincularás los botones de la página de inicio a ellas.</p>
+            
+            <p>Tu aplicación actualmente solo tiene una página. Necesitarás crear cuatro más. Al abrir la ventana "Crear página", debes elegir un nombre de página, un diseño de navegación y una plantilla.</p>
+            
+            <h4>Nombre de la página</h4>
+            <p>El título debe describir la información que mostrará la página y el tipo de página. Por ejemplo, un buen título para la página que contendrá una lista de todos los cursos existentes sería <em>Course_Overview</em>.</p>
+            <p><strong>Nota:</strong> El nombre de la página debe seguir la siguiente convención:</p>
+            <ul>
+                <li>Cada palabra debe comenzar con mayúscula.</li>
+                <li>Varias palabras deben estar separadas por un guión bajo (el uso de espacios en los nombres de las páginas dará lugar a errores).</li>
+                <li>La segunda palabra debe usar uno de los tipos de página acordados en el <a href="https://docs.mendix.com/refguide/dev-best-practices/">documento de mejores prácticas</a> de Mendix. Este documento será útil para muchas otras cosas, por lo que lo mencionaremos de nuevo.</li>
+            </ul>
+            
+            <h4>Diseño de navegación</h4>
+            <p>El diseño de navegación determina si se trata de una página a pantalla completa o de una ventana emergente más pequeña. En el caso de las páginas a pantalla completa, también determina dónde se muestra el menú de navegación: en la parte superior de la página (Atlas_TopBar) o en la barra lateral izquierda (Atlas_Default).</p>
+            
+            <p>Es mejor ser consistente al usar los diseños, especialmente en la navegación principal. Por lo tanto, dentro de una aplicación, mantén un diseño principal. Siempre puedes usar páginas emergentes cuando sea necesario. En este caso, usarás <strong>Atlas_Default</strong>.</p>
+            
+            <h4>Plantilla</h4>
+            <p>Esto precargará la página con diferentes tipos de widgets y estilos, según lo que elijas. Estas plantillas, creadas por nuestro equipo de UX, son una forma sencilla de crear rápidamente páginas atractivas e intuitivas. Están organizadas en diferentes secciones a la izquierda de la ventana de creación de páginas.</p>
+
+            <hr>
+
+            <h2 id="crearPaginas">3.5.1 Crear páginas</h2>
+            <p>En la tarea anterior, creaste botones. Estos botones deben dirigir a los usuarios a las páginas. ¡Es hora de crear estas páginas!</p>
+            
+            <ol>
+                <li>Haga clic derecho en <strong>MyFirstModule</strong> y seleccione <strong>Agregar página...</strong></li>
+                <li>En la pantalla "Crear página", nómbrala Course_Overview. Luego, selecciona el diseño <strong>Atlas_Default</strong> y, a continuación, la plantilla <strong>List</strong> en la sección "Listas" de la izquierda.</li>
+                <li>Cuando haya terminado, haga clic en <strong>Aceptar</strong>.</li>
+                <li>Repita estos pasos anteriores para crear cada una de las páginas que Jimmy necesita ahora mismo:
+                    <ul>
+                        <li><strong>Título</strong>: Descripción general de la ubicación</li>
+                        <li><strong>Diseño</strong>: Atlas_Default</li>
+                        <li><strong>Plantilla de página</strong>: Lista, de la sección Listas</li>
+                    </ul>
+                    <ul>
+                        <li><strong>Título</strong>: Resumen del profesor</li>
+                        <li><strong>Diseño</strong>: Atlas_Default</li>
+                        <li><strong>Plantilla de página</strong>: Lista, de la sección Listas</li>
+                    </ul>
+                    <ul>
+                        <li><strong>Título</strong>: Resumen del aprendiz</li>
+                        <li><strong>Diseño</strong>: Atlas_Default</li>
+                        <li><strong>Plantilla de página</strong>: Lista, de la sección Listas</li>
+                    </ul>
+                </li>
+                <li>Ahora deberías tener cuatro páginas nuevas en tu aplicación.</li>
+                <li>Hagamos que las nuevas páginas sean un poco menos idénticas. Abra cada una haciendo doble clic en ellas en el Explorador de aplicaciones y cambie el título del encabezado: Resumen del curso, Resumen de la ubicación, Resumen del profesor y Resumen del alumno.</li>
+            </ol>
+            
+            <p><strong>Consejo:</strong> Si desea obtener más información sobre las diferentes plantillas de página que ofrece Mendix, consulte el sitio <a href="https://atlas.mendix.com/">Atlas UI</a>.</p>
+
+            <hr>
+
+            <h2 id="vincularPaginas">3.5.2 Vincula tus páginas a los botones</h2>
+            <p>Ya has creado cuatro páginas de resumen para los cursos, las ubicaciones, los profesores y los alumnos. ¡Es hora de conectarlas con tu página de inicio!</p>
+            
+            <ol>
+                <li>Para ello, ve a tu página de inicio y haz clic en uno de los botones. Ahora, abre el panel <strong>Propiedades</strong> a la derecha y cambia su evento <strong>"Al hacer clic"</strong> a <strong>"Mostrar una página"</strong>.</li>
+                <li>Seleccione la página que desea mostrar en la ventana emergente y haga clic en <strong>"Seleccionar"</strong>. Repita este proceso con los otros tres botones. ¡Asegúrese de vincular la página correcta con el botón correcto!</li>
+            </ol>
+            
+            <p>¡Excelente trabajo! Ahora tus cuatro botones están conectados a sus páginas de resumen correspondientes.</p>
+            
+            <p><strong>Consejo:</strong> También puedes crear páginas directamente desde las propiedades de un botón. Esto te permitirá crear páginas aún más rápido. ¡Prueba ambos métodos y descubre cuál prefieres!</p>
+
+            <hr>
+
+            <h2 id="errores">3.6 Errores</h2>
+            <p>A medida que desarrolle en Studio Pro, notará que pueden aparecer puntos rojos con números en la ventana de edición y que aparecerán mensajes de error correspondientes debajo en el panel de errores.</p>
+            
+            <p>Estos indican partes de tu aplicación que están configuradas incorrectamente o que aún no se han configurado. Esto siempre ocurre en tiempo real, y Studio Pro impedirá que ejecutes tu aplicación a menos que corrijas cualquier error. Esto significa que, al desarrollar en Mendix, tu aplicación siempre estará prácticamente operativa.</p>
+            
+            <p>Para resolver un error, primero lea el mensaje correspondiente. Para ver la ubicación exacta del error en la aplicación, haga doble clic en el mensaje y se abrirá el elemento correspondiente. En este caso, verá cuatro mensajes que indican que no hay entidades configuradas para la fuente de datos de sus cuatro vistas de lista.</p>
+            
+            <p>No te preocupes: en el próximo módulo aprenderás qué es una entidad y por qué necesitas conectarla a la vista de lista.</p>
+            
+            <p>Por último, hablemos de cómo guardar tu trabajo, esta vez de forma permanente.</p>
+
+            <hr>
+
+            <h2 id="servidorEquipo">3.7 Servidor de equipo</h2>
+            <p>El Team Server es donde se almacena la versión oficial de tu aplicación. Cada vez que confirmas tus cambios, se guardan en el Team Server. Esto te permite colaborar con otros desarrolladores y nunca perder tu trabajo.</p>
+
+            <hr>
+
+            <h2 id="confirmarCambios">3.7.1 Confirmar cambios</h2>
+            <p>Comparta todo lo que has hecho con el Team Server para que sea imposible perder tu trabajo y puedas compartirlo con otros.</p>
+            
+            <ol>
+                <li>Vaya a <strong>Control de versiones</strong> y haga clic en <strong>Confirmar</strong>.</li>
+                <li>Mendix te avisará de que hay errores en tu proyecto. Responde <strong>"Sí"</strong>, pero aún así quieres confirmar. Tu aplicación nunca se ha ejecutado, así que confirmar errores no tiene ningún efecto.</li>
+                <li>Escriba un mensaje de confirmación descriptivo y seleccione a qué historia de usuario está vinculada esta confirmación.</li>
+                <li>Haga clic en <strong>Aceptar</strong>.</li>
+            </ol>
+            
+            <p>¡Listo! Verás en el Explorador de aplicaciones que tus puntos de estado ahora están todos grises, lo que significa que tu copia de trabajo es idéntica a la versión de Team Server con la que sincronizaste por última vez.</p>
+
+            <hr>
+
+            <h2 id="revisarTrabajo">3.8 Revisa tu trabajo</h2>
+            <p>Es posible crear instantáneas de aplicaciones que se pueden cargar en Studio Pro para crear una nueva aplicación idéntica. Estas se denominan Paquetes de Aplicaciones y tienen la extensión <strong>.mpk</strong>. En cada Resumen de cada Módulo, te ofreceremos un archivo .mpk que contiene la versión de la aplicación en ese punto de la Ruta de Aprendizaje. Aquí te explicamos cómo usarlo para revisar tu trabajo:</p>
+            
+            <ol>
+                <li>Descargue el archivo mpk y guárdelo en algún lugar donde pueda encontrarlo.</li>
+                <li>Abra una nueva instancia de Studio Pro.</li>
+                <li>Haga clic en <strong>Archivo</strong> > <strong>Importar paquete de aplicación...</strong></li>
+                <li>Busca el archivo mpk que acabas de descargar. Haz clic <strong>en "Abrir"</strong>.</li>
+                <li>Haga clic en Aceptar en la ventana que aparece.</li>
+                <li>(Si no necesita usar el Portal de Mendix con esta aplicación, puede acelerar el proceso de creación de la aplicación seleccionando <strong>Localmente en el disco</strong> en lugar de <strong>Nuevo Mendix Team Server</strong>. Siempre puede habilitar Team Server más tarde yendo a <strong>Control de versiones</strong> > <strong>Cargar al servidor de control de versiones...</strong> si elige crear rápidamente una aplicación solo local).</li>
+            </ol>
+            
+            <h4>Recursos disponibles para esta conferencia</h4>
+            <ul>
+                <li><a href="https://academy.mendix.com/">Solución del módulo 3 - Mx 10.0</a></li>
+                <li><a href="https://academy.mendix.com/">Solución del módulo 3 - Mx 10.24</a></li>
+                <li><a href="https://academy.mendix.com/">Solución del Módulo 3 - Mx 11.0</a></li>
+            </ul>
+
+            <hr>
+
+            <h2 id="resumen">3.9 Resumen</h2>
+            <p>En este módulo, pasó de capturar los requisitos a crear su aplicación y utilizó Studio Pro para crear las primeras páginas de su aplicación desde cero.</p>
+            
+            <p>¡Felicitaciones! ¡Ya tienes páginas atractivas e intuitivas! Continúa con el siguiente módulo para aprender a mostrar datos dinámicos en las páginas que acabas de crear.</p>
+
+            <hr>
+
+            <h2 id="preguntas">3.10 Comprobación de conocimientos</h2>
+            
+            <h4>Pregunta 1:</h4>
+            <p>Una página es responsiva cuando:</p>
+            <ul>
+                <li>Permite visualizar datos dinámicos</li>
+                <li>Gira a medida que giras tu móvil.</li>
+                <li>Incluye la interacción del usuario.</li>
+                <li>Funciona y se ve bien en todos los dispositivos.</li>
+            </ul>
+            
+            <h4>Pregunta 2:</h4>
+            <p>¿Cuántas filas puede tener una página?</p>
+            <ul>
+                <li>12</li>
+                <li>Tantos como necesites</li>
+                <li>4</li>
+                <li>1</li>
+            </ul>
+            
+            <h4>Pregunta 3:</h4>
+            <p>Es posible colocar varios widgets en un contenedor.</p>
+            <ul>
+                <li>FALSO</li>
+                <li>Verdadero</li>
+            </ul>
+            
+            <h4>Pregunta 4:</h4>
+            <p>Descargaste la última versión del proyecto desde Team Server e hiciste algunos cambios en la aplicación. ¿Qué debes hacer para que los miembros de tu equipo puedan ver los cambios?</p>
+            <ul>
+                <li>Publica tu aplicación en la nube</li>
+                <li>Actualizar la historia del usuario de En ejecución a Listo</li>
+                <li>Sincronizar con el Team Server</li>
+                <li>Confirme su aplicación en Team Server</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.x/dist/js/bootstrap.bundle.min.js"></script>
+
+    <footer class="py-4 bg-dark text-white">
+        <div class="container text-center">
+            <p>&copy; 2025 Mendix Academy · Todos los derechos reservados</p>
+            <p><a href="#" class="text-white me-3">Privacidad</a> <a href="#" class="text-white">Términos de uso</a></p>
+        </div>
+    </footer>
+</body>
+
+</html>

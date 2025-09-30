@@ -1,0 +1,1124 @@
+/* ===== Estilos para la sección #bienvenido ===== */
+
+/* Variables de tema */
+:root {
+  --primary-600: #6366f1; /* morado */
+  --primary-500: #7c3aed;
+  --accent: #06b6d4;      /* cian para resaltados */
+  --bg-section: #ffffff;
+  --muted: #6b7280;
+  --text: #111827;
+  --radius: 10px;
+  --container-max: 1100px;
+  --gap: 1rem;
+}
+
+/* Base de la sección */
+#bienvenido {
+  background: linear-gradient(180deg, rgba(99,102,241,0.03), rgba(124,58,237,0.01));
+  padding: 2.25rem 1.25rem;
+  display: block;
+}
+
+/* Contenedor interno visual */
+#bienvenido > .container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  background: var(--bg-section);
+  border-radius: var(--radius);
+  padding: 1.5rem 1.5rem;
+  box-shadow: 0 8px 28px rgba(17,24,39,0.06);
+  color: var(--text);
+  line-height: 1.65;
+}
+
+/* Encabezados */
+#bienvenido h2 {
+  font-size: 1.6rem;
+  margin-bottom: 0.5rem;
+  color: var(--primary-600);
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+#bienvenido h3 {
+  font-size: 1.125rem;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+#bienvenido h4, #bienvenido h5 {
+  color: #111827;
+  margin-top: 0.9rem;
+}
+
+/* Párrafos */
+#bienvenido p {
+  color: #2b3440;
+  margin-bottom: 0.75rem;
+  font-size: 0.99rem;
+}
+
+/* Listas */
+#bienvenido ul,
+#bienvenido ol {
+  margin-left: 1.1rem;
+  margin-bottom: 0.9rem;
+  padding-left: 1rem;
+}
+
+#bienvenido li {
+  margin-bottom: 0.5rem;
+  color: #374151;
+}
+
+/* Resaltar líneas o llamados */
+#bienvenido .callout {
+  display: block;
+  background: linear-gradient(90deg, rgba(99,102,241,0.06), rgba(6,182,212,0.03));
+  border-left: 4px solid var(--primary-500);
+  padding: 0.8rem 1rem;
+  border-radius: 6px;
+  margin: 0.9rem 0;
+  color: #0f172a;
+}
+
+/* Enlaces dentro de la sección */
+#bienvenido a {
+  color: var(--primary-500);
+  text-decoration: underline;
+}
+#bienvenido a:hover,
+#bienvenido a:focus {
+  color: var(--primary-600);
+  text-decoration: none;
+}
+
+/* Botón/CTA simple (por si agregas enlaces destacados) */
+#bienvenido .cta {
+  display: inline-block;
+  background: linear-gradient(180deg, var(--primary-600), var(--primary-500));
+  color: #fff;
+  padding: 0.55rem 0.95rem;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-top: 0.75rem;
+  box-shadow: 0 6px 18px rgba(99,102,241,0.18);
+  text-decoration: none;
+}
+#bienvenido .cta:focus,
+#bienvenido .cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(99,102,241,0.22);
+}
+
+/* Listas ordenadas con números más visibles */
+#bienvenido ol {
+  counter-reset: section-counter;
+}
+#bienvenido ol li {
+  position: relative;
+  padding-left: 2.2rem;
+}
+#bienvenido ol li::before {
+  counter-increment: section-counter;
+  content: counter(section-counter);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 6px;
+  background: rgba(99,102,241,0.12);
+  color: var(--primary-500);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* Pequeños ajustes visuales para bloques de texto largos */
+#bienvenido .muted {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* Accesibilidad / focus visible */
+#bienvenido a:focus,
+#bienvenido button:focus,
+#bienvenido .cta:focus {
+  outline: 3px solid rgba(99,102,241,0.18);
+  outline-offset: 3px;
+}
+
+/* Mobile / responsive */
+@media (max-width: 768px) {
+  #bienvenido { padding: 1.4rem 0.75rem; }
+  #bienvenido > .container { padding: 1rem; border-radius: 8px; }
+  #bienvenido h2 { font-size: 1.4rem; }
+  #bienvenido h3 { font-size: 1.05rem; }
+}
+
+/* Print friendly: quitar fondos pesados al imprimir */
+@media print {
+  #bienvenido,
+  #bienvenido > .container { background: #fff !important; box-shadow: none !important; color: #000; }
+  #bienvenido a { color: #000; text-decoration: underline; }
+}
+
+/* ===== Estilos para imágenes en #bienvenido ===== */
+
+/* Clase base: imagen responsiva y accesible */
+#bienvenido .img-responsive {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover; 
+}
+
+/* Variante: imagen hero (grande, centrada) */
+#bienvenido .img-hero {
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto 1rem auto;
+  border-radius: 12px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+}
+
+/* Variante: imagen alineada a la izquierda con texto envuelto */
+#bienvenido .img-left {
+  float: left;
+  width: 45%;
+  max-width: 420px;
+  margin: 0 1rem 1rem 0;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(17,24,39,0.06);
+}
+
+/* Variante: imagen alineada a la derecha con texto envuelto */
+#bienvenido .img-right {
+  float: right;
+  width: 45%;
+  max-width: 420px;
+  margin: 0 0 1rem 1rem;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(17,24,39,0.06);
+}
+
+/* Variante: avatar / pequeña con borde */
+#bienvenido .img-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(99,102,241,0.12);
+  box-shadow: 0 6px 16px rgba(2,6,23,0.06);
+}
+
+/* Variante: tarjeta / galería -->
+#bienvenido .img-card {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px 8px 0 0;
+}
+
+/* Variant: framed / with caption */
+#bienvenido figure {
+  margin: 0 0 1rem 0;
+}
+#bienvenido figcaption {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-top: 0.5rem;
+}
+
+/* Clase para sombreado pronunciado */
+#bienvenido .img-shadow {
+  box-shadow: 0 20px 40px rgba(2,6,23,0.12);
+}
+
+/* Clase para borde sutil */
+#bienvenido .img-border {
+  border: 1px solid rgba(15,23,42,0.06);
+}
+
+/* Clase para mantener aspecto (ej. 16:9) dentro de un contenedor */
+#bienvenido .img-aspect-16-9 {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Focus visible para accesibilidad cuando la imagen es interactiva (enlaces, botones) */
+#bienvenido a img:focus,
+#bienvenido img:focus {
+  outline: 3px solid rgba(99,102,241,0.18);
+  outline-offset: 4px;
+}
+
+/* Tamaños fijos (usar en <img class="img-small"> etc.) dentro de #bienvenido */
+#bienvenido .img-xs {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+#bienvenido .img-small {
+  width: 120px;
+  height: auto;
+  max-height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+#bienvenido .img-medium {
+  width: 200px;
+  height: auto;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Tamaños relativos (% del contenedor) */
+#bienvenido .img-25 { width: 25%; height: auto; max-width: 240px; object-fit: cover; border-radius: 8px; }
+#bienvenido .img-50 { width: 50%; height: auto; max-width: 480px; object-fit: cover; border-radius: 8px; }
+
+/* Mini-thumbnail con sombra y borde */
+#bienvenido .img-thumb {
+  width: 140px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid rgba(15,23,42,0.06);
+  box-shadow: 0 10px 24px rgba(2,6,23,0.06);
+}
+
+/* Avatar circular pequeño */
+#bienvenido .img-avatar {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid rgba(99,102,241,0.12);
+}
+
+/* Alineación con texto (pequeña, a la izquierda) */
+#bienvenido .img-left-small {
+  float: left;
+  width: 28%;
+  max-width: 180px;
+  margin: 0 1rem 1rem 0;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Limpia floats al final de la sección */
+#bienvenido::after { content: ""; display: table; clear: both; }
+
+/* Responsive: en pantallas pequeñas convierte todo a 100% ancho */
+@media (max-width: 768px) {
+  #bienvenido .img-left-small,
+  #bienvenido .img-25,
+  #bienvenido .img-50 {
+    width: 100% !important;
+    max-width: 100%;
+    float: none;
+    margin: 0 0 1rem 0;
+  }
+  #bienvenido .img-xs { width: 40px; height: 40px; }
+}
+
+
+
+
+
+/* ===== Estilos para la sección #modulo2 ===== */
+
+/* Variables de tema */
+:root {
+  --primary-600: #6366f1; /* morado */
+  --primary-500: #7c3aed;
+  --accent: #06b6d4;      /* cian para resaltados */
+  --bg-section: #ffffff;
+  --muted: #6b7280;
+  --text: #111827;
+  --radius: 10px;
+  --container-max: 1100px;
+  --gap: 1rem;
+}
+
+/* Base de la sección */
+#modulo2 {
+  background: linear-gradient(180deg, rgba(99,102,241,0.03), rgba(124,58,237,0.01));
+  padding: 2.25rem 1.25rem;
+  display: block;
+}
+
+/* Contenedor interno visual */
+#modulo2 > .container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  background: var(--bg-section);
+  border-radius: var(--radius);
+  padding: 1.5rem 1.5rem;
+  box-shadow: 0 8px 28px rgba(17,24,39,0.06);
+  color: var(--text);
+  line-height: 1.65;
+}
+
+/* Encabezados */
+#modulo2 h2 {
+  font-size: 1.6rem;
+  margin-bottom: 0.5rem;
+  color: var(--primary-600);
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+#modulo2 h3 {
+  font-size: 1.125rem;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+#modulo2 h4, #modulo2 h5 {
+  color: #111827;
+  margin-top: 0.9rem;
+}
+
+/* Párrafos */
+#modulo2 p {
+  color: #2b3440;
+  margin-bottom: 0.75rem;
+  font-size: 0.99rem;
+}
+
+/* Listas */
+#modulo2 ul,
+#modulo2 ol {
+  margin-left: 1.1rem;
+  margin-bottom: 0.9rem;
+  padding-left: 1rem;
+}
+
+#modulo2 li {
+  margin-bottom: 0.5rem;
+  color: #374151;
+}
+
+/* Resaltar líneas o llamados */
+#modulo2 .callout {
+  display: block;
+  background: linear-gradient(90deg, rgba(99,102,241,0.06), rgba(6,182,212,0.03));
+  border-left: 4px solid var(--primary-500);
+  padding: 0.8rem 1rem;
+  border-radius: 6px;
+  margin: 0.9rem 0;
+  color: #0f172a;
+}
+
+/* Enlaces dentro de la sección */
+#modulo2 a {
+  color: var(--primary-500);
+  text-decoration: underline;
+}
+#modulo2 a:hover,
+#modulo2 a:focus {
+  color: var(--primary-600);
+  text-decoration: none;
+}
+
+/* Botón/CTA simple (por si agregas enlaces destacados) */
+#modulo2 .cta {
+  display: inline-block;
+  background: linear-gradient(180deg, var(--primary-600), var(--primary-500));
+  color: #fff;
+  padding: 0.55rem 0.95rem;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-top: 0.75rem;
+  box-shadow: 0 6px 18px rgba(99,102,241,0.18);
+  text-decoration: none;
+}
+#modulo2 .cta:focus,
+#modulo2 .cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(99,102,241,0.22);
+}
+
+/* Listas ordenadas con números más visibles */
+#modulo2 ol {
+  counter-reset: section-counter;
+}
+#modulo2 ol li {
+  position: relative;
+  padding-left: 2.2rem;
+}
+#modulo2 ol li::before {
+  counter-increment: section-counter;
+  content: counter(section-counter);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 6px;
+  background: rgba(99,102,241,0.12);
+  color: var(--primary-500);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* Pequeños ajustes visuales para bloques de texto largos */
+#modulo2 .muted {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* Accesibilidad / focus visible */
+#modulo2 a:focus,
+#modulo2 button:focus,
+#modulo2 .cta:focus {
+  outline: 3px solid rgba(99,102,241,0.18);
+  outline-offset: 3px;
+}
+
+/* Mobile / responsive */
+@media (max-width: 768px) {
+  #modulo2 { padding: 1.4rem 0.75rem; }
+  #modulo2 > .container { padding: 1rem; border-radius: 8px; }
+  #modulo2 h2 { font-size: 1.4rem; }
+  #modulo2 h3 { font-size: 1.05rem; }
+}
+
+/* Print friendly: quitar fondos pesados al imprimir */
+@media print {
+  #modulo2,
+  #modulo2 > .container { background: #fff !important; box-shadow: none !important; color: #000; }
+  #modulo2 a { color: #000; text-decoration: underline; }
+}
+
+/* ===== Estilos para imágenes en #modulo2 ===== */
+
+/* Clase base: imagen responsiva y accesible */
+#modulo2 .img-responsive {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover; 
+}
+
+/* Variante: imagen hero (grande, centrada) */
+#modulo2 .img-hero {
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto 1rem auto;
+  border-radius: 12px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+}
+
+/* Variante: imagen alineada a la izquierda con texto envuelto */
+#modulo2 .img-left {
+  float: left;
+  width: 45%;
+  max-width: 420px;
+  margin: 0 1rem 1rem 0;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(17,24,39,0.06);
+}
+
+/* Variante: imagen alineada a la derecha con texto envuelto */
+#modulo2 .img-right {
+  float: right;
+  width: 45%;
+  max-width: 420px;
+  margin: 0 0 1rem 1rem;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(17,24,39,0.06);
+}
+
+/* Variante: avatar / pequeña con borde */
+#modulo2 .img-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(99,102,241,0.12);
+  box-shadow: 0 6px 16px rgba(2,6,23,0.06);
+}
+
+/* Variante: tarjeta / galería -->
+#modulo2 .img-card {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px 8px 0 0;
+}
+
+/* Variant: framed / with caption */
+#modulo2 figure {
+  margin: 0 0 1rem 0;
+}
+#modulo2 figcaption {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-top: 0.5rem;
+}
+
+/* Clase para sombreado pronunciado */
+#modulo2 .img-shadow {
+  box-shadow: 0 20px 40px rgba(2,6,23,0.12);
+}
+
+/* Clase para borde sutil */
+#modulo2 .img-border {
+  border: 1px solid rgba(15,23,42,0.06);
+}
+
+/* Clase para mantener aspecto (ej. 16:9) dentro de un contenedor */
+#modulo2 .img-aspect-16-9 {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Focus visible para accesibilidad cuando la imagen es interactiva (enlaces, botones) */
+#modulo2 a img:focus,
+#modulo2 img:focus {
+  outline: 3px solid rgba(99,102,241,0.18);
+  outline-offset: 4px;
+}
+
+/* Tamaños fijos (usar en <img class="img-small"> etc.) dentro de #modulo2 */
+#modulo2 .img-xs {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+#modulo2 .img-small {
+  width: 120px;
+  height: auto;
+  max-height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+#modulo2 .img-medium {
+  width: 200px;
+  height: auto;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Tamaños relativos (% del contenedor) */
+#modulo2 .img-25 { width: 25%; height: auto; max-width: 240px; object-fit: cover; border-radius: 8px; }
+#modulo2 .img-50 { width: 50%; height: auto; max-width: 480px; object-fit: cover; border-radius: 8px; }
+
+/* Mini-thumbnail con sombra y borde */
+#modulo2 .img-thumb {
+  width: 140px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid rgba(15,23,42,0.06);
+  box-shadow: 0 10px 24px rgba(2,6,23,0.06);
+}
+
+/* Avatar circular pequeño */
+#modulo2 .img-avatar {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid rgba(99,102,241,0.12);
+}
+
+/* Alineación con texto (pequeña, a la izquierda) */
+#modulo2 .img-left-small {
+  float: left;
+  width: 28%;
+  max-width: 180px;
+  margin: 0 1rem 1rem 0;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Limpia floats al final de la sección */
+#modulo2::after { content: ""; display: table; clear: both; }
+
+/* Responsive: en pantallas pequeñas convierte todo a 100% ancho */
+@media (max-width: 768px) {
+  #modulo2 .img-left-small,
+  #modulo2 .img-25,
+  #modulo2 .img-50 {
+    width: 100% !important;
+    max-width: 100%;
+    float: none;
+    margin: 0 0 1rem 0;
+  }
+  #modulo2 .img-xs { width: 40px; height: 40px; }
+}
+
+
+/* ===== Estilos para la sección #modulo3 ===== */
+
+/* Variables de tema */
+:root {
+  --primary-600: #6366f1; /* morado */
+  --primary-500: #7c3aed;
+  --accent: #06b6d4;      /* cian para resaltados */
+  --bg-section: #ffffff;
+  --muted: #6b7280;
+  --text: #111827;
+  --radius: 10px;
+  --container-max: 1100px;
+  --gap: 1rem;
+}
+
+/* Base de la sección */
+#modulo3 {
+  background: linear-gradient(180deg, rgba(99,102,241,0.03), rgba(124,58,237,0.01));
+  padding: 2.25rem 1.25rem;
+  display: block;
+}
+
+/* Contenedor interno visual */
+#modulo3 > .container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  background: var(--bg-section);
+  border-radius: var(--radius);
+  padding: 1.5rem 1.5rem;
+  box-shadow: 0 8px 28px rgba(17,24,39,0.06);
+  color: var(--text);
+  line-height: 1.65;
+}
+
+/* Encabezados */
+#modulo3 h2 {
+  font-size: 1.6rem;
+  margin-bottom: 0.5rem;
+  color: var(--primary-600);
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+#modulo3 h3 {
+  font-size: 1.125rem;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+#modulo3 h4, #modulo3 h5 {
+  color: #111827;
+  margin-top: 0.9rem;
+}
+
+/* Párrafos */
+#modulo3 p {
+  color: #2b3440;
+  margin-bottom: 0.75rem;
+  font-size: 0.99rem;
+}
+
+/* Listas */
+#modulo3 ul,
+#modulo3 ol {
+  margin-left: 1.1rem;
+  margin-bottom: 0.9rem;
+  padding-left: 1rem;
+}
+
+#modulo3 li {
+  margin-bottom: 0.5rem;
+  color: #374151;
+}
+
+/* Resaltar líneas o llamados */
+#modulo3 .callout {
+  display: block;
+  background: linear-gradient(90deg, rgba(99,102,241,0.06), rgba(6,182,212,0.03));
+  border-left: 4px solid var(--primary-500);
+  padding: 0.8rem 1rem;
+  border-radius: 6px;
+  margin: 0.9rem 0;
+  color: #0f172a;
+}
+
+/* Enlaces dentro de la sección */
+#modulo3 a {
+  color: var(--primary-500);
+  text-decoration: underline;
+}
+#modulo3 a:hover,
+#modulo3 a:focus {
+  color: var(--primary-600);
+  text-decoration: none;
+}
+
+/* Botón/CTA simple (por si agregas enlaces destacados) */
+#modulo3 .cta {
+  display: inline-block;
+  background: linear-gradient(180deg, var(--primary-600), var(--primary-500));
+  color: #fff;
+  padding: 0.55rem 0.95rem;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-top: 0.75rem;
+  box-shadow: 0 6px 18px rgba(99,102,241,0.18);
+  text-decoration: none;
+}
+#modulo3 .cta:focus,
+#modulo3 .cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(99,102,241,0.22);
+}
+
+/* Listas ordenadas con números más visibles */
+#modulo3 ol {
+  counter-reset: section-counter;
+}
+#modulo3 ol li {
+  position: relative;
+  padding-left: 2.2rem;
+}
+#modulo3 ol li::before {
+  counter-increment: section-counter;
+  content: counter(section-counter);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 6px;
+  background: rgba(99,102,241,0.12);
+  color: var(--primary-500);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* Pequeños ajustes visuales para bloques de texto largos */
+#modulo3 .muted {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* Accesibilidad / focus visible */
+#modulo3 a:focus,
+#modulo3 button:focus,
+#modulo3 .cta:focus {
+  outline: 3px solid rgba(99,102,241,0.18);
+  outline-offset: 3px;
+}
+
+/* Mobile / responsive */
+@media (max-width: 768px) {
+  #modulo3 { padding: 1.4rem 0.75rem; }
+  #modulo3 > .container { padding: 1rem; border-radius: 8px; }
+  #modulo3 h2 { font-size: 1.4rem; }
+  #modulo3 h3 { font-size: 1.05rem; }
+}
+
+/* Print friendly: quitar fondos pesados al imprimir */
+@media print {
+  #modulo3,
+  #modulo3 > .container { background: #fff !important; box-shadow: none !important; color: #000; }
+  #modulo3 a { color: #000; text-decoration: underline; }
+}
+
+/* ===== Estilos para imágenes en #modulo3 ===== */
+
+/* Clase base: imagen responsiva y accesible */
+#modulo3 .img-responsive {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover; 
+}
+
+/* Variante: imagen hero (grande, centrada) */
+#modulo3 .img-hero {
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto 1rem auto;
+  border-radius: 12px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+}
+
+/* Variante: imagen alineada a la izquierda con texto envuelto */
+#modulo3 .img-left {
+  float: left;
+  width: 45%;
+  max-width: 420px;
+  margin: 0 1rem 1rem 0;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(17,24,39,0.06);
+}
+
+/* Variante: imagen alineada a la derecha con texto envuelto */
+#modulo3 .img-right {
+  float: right;
+  width: 45%;
+  max-width: 420px;
+  margin: 0 0 1rem 1rem;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(17,24,39,0.06);
+}
+
+/* Variante: avatar / pequeña con borde */
+#modulo3 .img-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(99,102,241,0.12);
+  box-shadow: 0 6px 16px rgba(2,6,23,0.06);
+}
+
+/* Variante: tarjeta / galería -->
+#modulo3 .img-card {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px 8px 0 0;
+}
+
+/* Variant: framed / with caption */
+#modulo3 figure {
+  margin: 0 0 1rem 0;
+}
+#modulo3 figcaption {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-top: 0.5rem;
+}
+
+/* Clase para sombreado pronunciado */
+#modulo3 .img-shadow {
+  box-shadow: 0 20px 40px rgba(2,6,23,0.12);
+}
+
+/* Clase para borde sutil */
+#modulo3 .img-border {
+  border: 1px solid rgba(15,23,42,0.06);
+}
+
+/* Clase para mantener aspecto (ej. 16:9) dentro de un contenedor */
+#modulo3 .img-aspect-16-9 {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Focus visible para accesibilidad cuando la imagen es interactiva (enlaces, botones) */
+#modulo3 a img:focus,
+#modulo3 img:focus {
+  outline: 3px solid rgba(99,102,241,0.18);
+  outline-offset: 4px;
+}
+
+/* Tamaños fijos (usar en <img class="img-small"> etc.) dentro de #modulo3 */
+#modulo3 .img-xs {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+#modulo3 .img-small {
+  width: 120px;
+  height: auto;
+  max-height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+#modulo3 .img-medium {
+  width: 200px;
+  height: auto;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Tamaños relativos (% del contenedor) */
+#modulo3 .img-25 { width: 25%; height: auto; max-width: 240px; object-fit: cover; border-radius: 8px; }
+#modulo3 .img-50 { width: 50%; height: auto; max-width: 480px; object-fit: cover; border-radius: 8px; }
+
+/* Mini-thumbnail con sombra y borde */
+#modulo3 .img-thumb {
+  width: 140px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid rgba(15,23,42,0.06);
+  box-shadow: 0 10px 24px rgba(2,6,23,0.06);
+}
+
+/* Avatar circular pequeño */
+#modulo3 .img-avatar {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid rgba(99,102,241,0.12);
+}
+
+/* Alineación con texto (pequeña, a la izquierda) */
+#modulo3 .img-left-small {
+  float: left;
+  width: 28%;
+  max-width: 180px;
+  margin: 0 1rem 1rem 0;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Limpia floats al final de la sección */
+#modulo3::after { content: ""; display: table; clear: both; }
+
+/* Responsive: en pantallas pequeñas convierte todo a 100% ancho */
+@media (max-width: 768px) {
+  #modulo3 .img-left-small,
+  #modulo3 .img-25,
+  #modulo3 .img-50 {
+    width: 100% !important;
+    max-width: 100%;
+    float: none;
+    margin: 0 0 1rem 0;
+  }
+  #modulo3 .img-xs { width: 40px; height: 40px; }
+}
+
+
+/* ===== NAVBAR - mejoras visuales y responsivas ===== */
+
+/* Si usas variables en :root ya, estos colores reutilizan tu tema */
+:root {
+  --nav-bg: #ffffff;
+  --nav-border: rgba(15,23,42,0.04);
+  --nav-text: #111827;
+  --nav-muted: #6b7280;
+  --nav-accent: var(--primary-500, #7c3aed);
+}
+
+/* Navbar base */
+.navbar {
+  background: var(--nav-bg);
+  border-bottom: 1px solid var(--nav-border);
+  padding: 0.45rem 0;
+  box-shadow: 0 6px 20px rgba(2,6,23,0.02);
+}
+
+/* Brand */
+.navbar .navbar-brand {
+  font-weight: 700;
+  color: var(--nav-text);
+  margin-right: 1rem;
+  white-space: nowrap;
+  padding-left: 0.5rem;
+}
+
+/* Mejora del colapso / contenedor de enlaces */
+.navbar-collapse {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Elementos de la lista: use flex con gap para separación consistente */
+.navbar-nav {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin-left: auto; /* mantiene la nav a la derecha si usas ms-auto en HTML también */
+}
+
+/* Links visuales tipo pill */
+.navbar-nav .nav-link {
+  padding: 0.45rem 0.6rem;
+  border-radius: 999px;
+  color: var(--nav-muted);
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: background .15s, color .15s, transform .08s;
+}
+
+/* Hover / active */
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link:focus {
+  color: var(--nav-text);
+  background: rgba(99,102,241,0.06);
+  text-decoration: none;
+  transform: translateY(-1px);
+  outline: none;
+}
+
+/* Link activo destacado */
+.navbar-nav .nav-link.active {
+  background: linear-gradient(180deg, var(--nav-accent), var(--primary-600, #6366f1));
+  color: #fff !important;
+  box-shadow: 0 8px 28px rgba(99,102,241,0.14);
+}
+
+/* Toggle button (mejora visual) */
+.navbar-toggler {
+  border: 1px solid rgba(15,23,42,0.04);
+  padding: 0.25rem 0.5rem;
+}
+
+/* Si tienes muchos ítems: en pantallas pequeñas cambiar a columna (Bootstrap hace esto dentro del collapse),
+   añadimos spacing extra para que quede claro y legible. */
+@media (max-width: 991px) {
+  .navbar-nav {
+    flex-direction: column;
+    gap: 0.35rem;
+    width: 100%;
+    padding: 0.5rem 0.25rem;
+  }
+  .navbar-nav .nav-link {
+    width: 100%;
+    border-radius: 8px;
+  }
+}
+
+/* Para evitar que textos largos rompan layout: truncado controlado */
+.navbar-nav .nav-link span,
+.navbar-brand span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Accessibility: foco visible */
+.navbar-nav .nav-link:focus {
+  outline: 3px solid rgba(99,102,241,0.14);
+  outline-offset: 3px;
+}

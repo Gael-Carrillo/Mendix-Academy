@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Módulo 1 — Introducción</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.x/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand" href="#">Modulo 1 - Introducción</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#bienVenido">1.1 Bienvenida</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#interAcademi">1.2 La Interfaz de la Academia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Eco">1.3 Ecosistema de Mendix</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Desc">1.3.1 Descarga Medix Pro</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Conf">1.3.2 Configuración</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Res">1.4 Resumen</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Preg">1.5 Comprovacion de Conocimientos</a></li>
+                </ul>
+                <a class="btn btn-primary ms-lg-3" onclick="location.href='index.html'">Inicio</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- INICIO: Contenido completo de la ruta de aprendizaje (pegar en ModuloUno.html) -->
+    <section id="bienvenido" class="py-5">
+        <div class="container">
+            <h2 id="bienVenido">1.1 Bienvenido</h2>
+            <p>¡Bienvenido a la ruta de aprendizaje de Rapid Developer! ¡Nos alegra tenerte aquí!</p>
+
+            <p>Esta ruta de aprendizaje es para todos aquellos que quieran aprender a crear aplicaciones con la
+                plataforma Mendix. Independientemente
+                de si tienes conocimientos técnicos o no, al finalizar esta ruta de aprendizaje, podrás usar Mendix y
+                crear aplicaciones increíbles.
+            </p>
+            <img src="img/Muno.png" alt="Descripción breve de la imagen" class="img-responsive img-hero img-shadow">
+
+            <h3>Al finalizar esta ruta de aprendizaje, usted podrá:</h3>
+            <ul>
+                <li>Describe los diferentes componentes de la plataforma Mendix y su función.</li>
+                <li>Configura tu perfil de la Comunidad Mendix</li>
+                <li>Establezca una sólida colaboración con su equipo a través de Mendix</li>
+                <li>Reconocer los elementos de la interfaz de usuario de Mendix Studio Pro</li>
+                <li>Crea páginas en tu aplicación</li>
+                <li>Agregue y estructure datos en el modelo de dominio de su aplicación</li>
+                <li>Utilice asociaciones para conectar diferentes tipos de datos para formar relaciones en su aplicación
+                </li>
+                <li>Crea lógica personalizada en tu aplicación con Microflows</li>
+                <li>Automatizar procesos dentro de una aplicación</li>
+                <li>Asegúrese de que su aplicación incluya datos válidos y consistentes</li>
+                <li>Protege tu aplicación</li>
+            </ul>
+
+            <p>La ruta de aprendizaje de Rapid Developer consta de diez módulos. Cada módulo consta de varias unidades
+                más pequeñas,
+                como explicaciones, tareas y evaluaciones de conocimientos. Le recomendamos completar todas las tareas,
+                ya que le brindarán
+                experiencia práctica con Mendix.</p>
+
+            <p>Si te quedas atascado en el camino, puedes descargar la aplicación de solución en los Recursos
+                proporcionados en el módulo Conclusión.</p>
+
+            <h3>Examen</h3>
+            <p>Al completar esta ruta de aprendizaje, podrás presentarte al examen para obtener el Certificado de
+                Desarrollador Rápido. El examen consta de 50 preguntas
+                de opción múltiple. Para aprobar, tu puntuación general debe ser superior al 75 % y tus puntuaciones por
+                categoría al menos al 40 %. ¡Así serás un Desarrollador
+                Rápido certificado de Mendix!</p>
+
+            <p>¡Prepárate para divertirte al estilo Mendix!</p>
+
+            <hr>
+
+            <h3 id="interAcademi">La interfaz de la Academia</h3>
+            <p>La interfaz de la Academia utiliza un método intuitivo y visual para ayudarte a alcanzar tus objetivos de
+                aprendizaje. Contiene los siguientes elementos:</p>
+
+            <h4>Módulos y conferencias</h4>
+            <p>Esta ruta de aprendizaje consta de varios módulos. Cada módulo contiene diferentes lecciones. Las
+                lecciones incluyen:</p>
+
+            <h5>Teoría</h5>
+            <p>Los conceptos fundamentales se explican en las clases teóricas. Se utiliza un caso práctico (la app de
+                Jimmy's Learning) para ilustrar estos conceptos. También se utilizan
+                ejemplos cotidianos para explicar nociones más abstractas, como entidades y funciones. En algunos casos,
+                las imágenes ayudan a visualizar los procesos.</p>
+
+            <h5>Práctica</h5>
+            <p>¡La mejor manera de aprender es poner en práctica estos nuevos conocimientos! Por eso, esta ruta de
+                aprendizaje incluye muchas tareas y tutoriales. Hay instrucciones detalladas
+                paso a paso sobre cómo realizar todas las tareas. ¡Sigue las historias de usuario y ayuda a Jimmy a
+                crear la aplicación con la que sueña! Si buscas un reto adicional, sigue las
+                tareas sin consultar la explicación paso a paso y luego vuelve para comprobar si lo hiciste todo
+                correctamente.</p>
+
+            <h5>Resumen</h5>
+            <p>Al final de cada módulo, encontrarás una descripción general de lo aprendido.</p>
+
+            <h5>Prueba de conocimientos</h5>
+            <p>No olvides realizar la prueba de conocimientos de cada módulo. Si respondes correctamente a la mayoría de
+                las preguntas, pasa al siguiente módulo. De lo contrario, te recomendamos repasar la teoría y las tareas
+                una vez más antes de continuar. ¡No te preocupes! Puedes realizar la prueba de conocimientos tantas
+                veces como quieras. ¡Los resultados no afectarán tu examen de certificación!</p>
+
+            <h3>Recursos</h3>
+            <p>En muchas conferencias, puedes encontrar material útil que puedes descargar. Los recursos más comunes
+                son:</p>
+            <ul>
+                <li>La última versión de la aplicación utilizada en el caso práctico (la aplicación de aprendizaje de
+                    Jimmy). Puedes usarla para revisar tu trabajo, pasar a un módulo que te interese o continuar con la
+                    capacitación incluso si la aplicación que has creado no funciona correctamente.</li>
+                <li>Archivos de Excel que puedes importar a tu proyecto</li>
+                <li>Una aplicación de solución proporcionada al final de la ruta de aprendizaje para que puedas
+                    verificar tu trabajo.</li>
+            </ul>
+
+            <h3>Comentario</h3>
+            <p>Si tiene algún comentario mientras recorre este camino, puede enviarlo utilizando el botón Comentarios a
+                la derecha de esta pantalla. Al final del recorrido de aprendizaje, ofrecemos una encuesta que puedes
+                completar con tus comentarios generales.
+            </p>
+
+            <hr>
+
+            <h3 id="Eco">Ecosistema de Mendix</h3>
+            <p>Mendix ofrece una variedad de herramientas que puedes usar para crear y administrar tus aplicaciones.</p>
+
+            <h4>Gestión de proyectos en línea</h4>
+            <p>Uno de los entornos de la plataforma Mendix que utilizarás es el Portal de Mendix. Desde allí, podrás
+                crear nuevas aplicaciones, gestionar las que ya tienes (o proyectos) y comunicarte con tu equipo de
+                proyecto. También puedes vincular una aplicación de Mendix a Jira si gestionas tus proyectos desde allí.
+                Para aprender a configurar el Conector de Jira, consulta este documento. En el módulo 2, te
+                familiarizarás con el Portal de Mendix, ya que lo usarás para crear y gestionar tu propia aplicación.
+            </p>
+
+            <h4>El marketplace</h4>
+            <p>El Marketplace es donde descargas el entorno de desarrollo (Mendix Studio Pro) para empezar a crear tu
+                app. También es tu lugar ideal para encontrar widgets (pequeños componentes) y módulos (funciones
+                completas) personalizados que puedes usar para crear apps aún más increíbles. Por ejemplo, en el futuro,
+                podrías querer usar Google Maps para mostrar la ubicación de los usuarios o para enviar notificaciones
+                push. Puedes descargar esta funcionalidad y más desde el Marketplace de Mendix directamente a tu app.
+                Incluso puedes crear tu propio contenido personalizado y compartirlo con el mundo, o solo con tu
+                organización, a través del Marketplace.</p>
+
+            <h4>Interfaz de usuario de Atlas</h4>
+            <p>¿Necesitas ayuda para diseñar tu app y hacerla fácil de usar? Visita nuestro sitio web de Atlas UI para
+                ver los widgets y bloques de construcción listos para usar que puedes usar para que tu app de Mendix sea
+                más atractiva e intuitiva.</p>
+
+            <h4>Mendix Studio Pro</h4>
+            <p>Si vas a ser un desarrollador de Mendix, pasarás la mayor parte de tu tiempo en Mendix Studio Pro porque
+                aquí es donde puedes hacer todo el trabajo pesado al crear tu aplicación.</p>
+            <p>Studio Pro ofrece todas las funciones de la plataforma Mendix en un único programa descargable. Este
+                editor se ejecuta en tu equipo Windows local y muestra las páginas en modo WYSIWYG (lo que ves es lo que
+                obtienes). Esto significa que al editar una página, esta se verá exactamente igual que cuando la
+                aplicación esté ejecutándose. Studio Pro también cuenta con funciones que permiten un control preciso de
+                la interfaz de usuario, la lógica personalizada, la seguridad y la integración con servicios externos.
+                Además, permite escribir código personalizado en Java o JavaScript si tu aplicación lo requiere.</p>
+
+            <h4>Catalogar</h4>
+            <p>Al desarrollar tu aplicación, puedes encontrar y usar datos proporcionados por otras aplicaciones. Las
+                fuentes de datos registradas se encuentran en el panel Integración y garantizan la coherencia de los
+                datos utilizados en toda la organización. El Catálogo es un directorio inteligente (como una guía
+                telefónica) que se utiliza en tiempo de diseño para que una aplicación se conecte directamente con otra
+                y obtenga los datos necesarios.</p>
+
+            <h4>Apoyo</h4>
+            <p>Si el problema no está en cómo diseñar o crear tu aplicación, y algo realmente parece estar roto (por
+                ejemplo, ya ni siquiera puedes visitar o editar tu aplicación), comunícate con nuestro Equipo de Soporte
+                y ellos harán todo lo posible para ayudarte.</p>
+
+            <h4>Comunidad de Mendix</h4>
+            <p>La Comunidad Mendix es donde puedes comunicarte con otros desarrolladores de Mendix y acumular puntos e
+                insignias para demostrar tus habilidades. ¡Aquí puedes hacer preguntas a tus compañeros y compartir
+                ideas para nuevas funciones de Mendix!</p>
+
+            <h4>Documentación de Mendix</h4>
+            <p>Si no está seguro de cómo usar alguna función de la Plataforma Mendix, consulte nuestra Documentación
+                para obtener información sobre este tema. Aquí encontrará la Guía de Referencia de Mendix completa y
+                tutoriales útiles. La información de la documentación puede ser un poco técnica, así que si necesita más
+                ayuda (o no encuentra lo que busca), el siguiente paso es consultar la Comunidad Mendix.</p>
+
+            <p><strong>Consejo:</strong> Desde Mendix Studio Pro, presione la tecla F1 en su teclado para ir
+                inmediatamente a la documentación de Mendix correspondiente a la parte específica del programa que esté
+                viendo.</p>
+
+            <h3>Academia Mendix</h3>
+            <p>Ya seas principiante o avanzado, un emprendedor que crea apps o un desarrollador técnico experimentado,
+                Academy ofrece contenido para todo tipo de usuarios y niveles de habilidad para ayudarte a lograr la
+                tarea que deseas. Aquí encontrarás rutas de aprendizaje como esta, pero también temas más avanzados y
+                cursos en video más cortos. El contenido se actualiza y amplía regularmente, así que regresa de vez en
+                cuando para mantenerte informado y seguir mejorando.
+            </p>
+
+            <hr>
+
+            <h3 id="Desc">Descargar Mendix Studio Pro</h3>
+            <p>Mendix Studio Pro es un programa que se instala en el ordenador tras descargarlo del Marketplace.
+                ¡Hagámoslo ahora mismo! Accede aquí e instala Studio Pro 10.0.0 en tu ordenador.</p>
+
+            <p>Este proceso puede tardar un poco, así que puedes continuar con el siguiente tema mientras se descarga e
+                instala Mendix Studio Pro. Si necesitas ayuda con el proceso, consulta "Cómo instalar Mendix Studio
+                Pro".</p>
+
+            <p>¿Usas un dispositivo Mac? Con una máquina virtual Windows, puedes ejecutar Mendix Studio Pro en tu Mac.
+                Para obtener más información, sigue este tutorial.
+            </p>
+
+            <hr>
+
+            <h3 id="Conf">Configura tu perfil de comunidad</h3>
+            <p>Ahora ya sabes bastante sobre Mendix. ¡Es hora de que tú y la comunidad de Mendix te conozcan un poco
+                mejor! Para presentarte, crea tu perfil de la comunidad.</p>
+
+            <ol>
+                <li>Vaya al portal de Mendix.</li>
+                <li>Seleccione el ícono de avatar en la esquina superior derecha y haga clic en Ver su perfil.</li>
+                <li>Estás en tu página de perfil. ¿Ves la insignia gris de Mendix? Representa tu nivel de Mendix. Una
+                    vez que hayas completado este proceso de aprendizaje y aprobado el examen de certificación, serás un
+                    Desarrollador Rápido. Esta insignia se volverá verde y permitirá que todos sepan que sabes crear
+                    aplicaciones con Mendix.</li>
+                <li>Haga clic en el ícono Configuración para agregar sus habilidades y escribir un resumen sobre usted.
+                </li>
+                <li>¿Qué sigue? ¿Quieres cambiar tu foto de perfil? Puedes hacerlo en la página Configuración de perfil.
+                    Haz clic en Información general en el menú de la izquierda y luego en Editar avatar para cambiar tu
+                    foto de perfil.</li>
+                <li>¡No olvides guardar tus cambios!</li>
+                <li>Después de completar toda la información necesaria, puedes hacer público tu perfil. Para ello, ve a
+                    la pestaña "Avanzado " del menú de configuración. Desplázate hasta la sección "Visibilidad del
+                    perfil" en la parte inferior de la página y haz clic en " Hacer público mi perfil".</li>
+            </ol>
+
+            <hr>
+
+            <h3 id="Res">Resumen</h3>
+            <p>¿Ves las marcas verdes junto a cada tema? Indican las clases que ya has completado. Tu progreso en el
+                primer módulo, la Introducción, está casi al 100 %. ¡Felicidades!</p>
+
+            <p>En este módulo, te familiarizaste con la interfaz de la Academia, aprendiste sobre los diferentes
+                elementos que componen la plataforma Mendix, descargaste Studio Pro y configuraste tu perfil de la
+                Comunidad Mendix.</p>
+
+            <p>¡Abróchate el cinturón y comienza tu viaje de creación de aplicaciones!</p>
+            
+            <hr>
+
+            <h3 id="Preg">Preguntas rápidas</h3>
+            <ol>
+                <li>
+                    <strong>Pregunta 1:</strong> ¿Puedes crear una nueva app desde el Mendix Portal?
+                    <ul class="quiz-options">
+                        <li>False</li>
+                        <li>True</li>
+                    </ul>
+                </li>
+
+                <li>
+                    <strong>Pregunta 2:</strong> Si un equipo Scrum se queda atascado por cosas que están fuera de su
+                    control, ¿quién es responsable de eliminar esos impedimentos?
+                    <ul class="quiz-options">
+                        <li>El Development Team</li>
+                        <li>El Project Manager</li>
+                        <li>El Scrum Master</li>
+                        <li>El Product Owner</li>
+                    </ul>
+                </li>
+
+                <li>
+                    <strong>Pregunta 3:</strong> Un factor crítico de éxito para empresas que trabajan con Mendix es:
+                    <ul class="quiz-options">
+                        <li>Trabajar en equipos pequeños y cross-funcionales</li>
+                        <li>Conocer programación orientada a objetos</li>
+                        <li>Trabajar individualmente en proyectos según la experiencia</li>
+                        <li>Implementar el enfoque waterfall</li>
+                    </ul>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <section id="modulos" class="py-5">
+        <div class="container">
+            <h2 class="mb-4">Continuar al siguente modulo</h2>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                <!-- Módulo 2-->
+                <div class="col">
+                    <button class="card h-100 border-primary w-100 text-start p-0 btn btn-outline-primary"
+                        onclick="location='ModuloDos.html'">
+                        <div class="card-body">
+                            <h5 class="card-title">Módulo 2 - Colabora con tu equipo</h5>
+                            <p class="card-text">En este módulo, explorará cómo Mendix respalda la metodología Agile
+                                y permite la colaboración entre TI y el negocio.
+                            </p>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.x/dist/js/bootstrap.bundle.min.js">
+        onclick = "location.href='index.html'"
+    </script>
+
+    <footer class="py-4 bg-dark text-white">
+        <div class="container text-center">
+            <p>&copy; 2025 Mendix Academy · Todos los derechos reservados</p>
+
+            <p><a href="#" class="text-white me-3">Privacidad</a> <a href="#" class="text-
+            white">Términos de uso</a></p>
+
+        </div>
+    </footer>
+</body>
+
+</html>

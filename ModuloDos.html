@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Módulo 2 - Colabora con tu equipo</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.x/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand" href="#">Módulo 2 - Colabora con tu equipo</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#objetivos">Objetivos de aprendizaje</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gestionCicloVida">2.1 Gestión del ciclo de vida</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#casoUso">2.2 Caso de uso: LearnNow</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#metodologia">2.3 Metodología del proyecto</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#roles">2.4 Roles de la aplicación</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#construirEquipo">2.5 Construir un equipo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#historiasUsuario">2.6 Historias de usuario</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#wireframes">2.8 Crear wireframes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#epicas">2.9 Épicas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#agregarHistorias">2.10 Agregar historias</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#resumen">2.11 Resumen</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#preguntas">2.12 Comprobación</a></li>
+                </ul>
+                <a class="btn btn-primary ms-lg-3" onclick="location.href='index.html'">Inicio</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido del Módulo 2 -->
+    <section id="modulo2" class="py-5">
+        <div class="container">
+            <h2 id="objetivos">Objetivos de aprendizaje</h2>
+            <p>Al finalizar este módulo, usted podrá:</p>
+            <ul>
+                <li>Describir la gestión del ciclo de vida de las aplicaciones</li>
+                <li>Crear una nueva aplicación</li>
+                <li>Describir la metodología de proyectos Agile y sus beneficios</li>
+                <li>Definir los diferentes roles involucrados en un equipo Scrum</li>
+                <li>Identificar a su equipo de proyecto Mendix e invitar a los miembros del equipo a su aplicación</li>
+                <li>Explicar el papel y la importancia de las historias de usuario</li>
+                <li>Crear un wireframe para tu aplicación</li>
+                <li>Crear y administrar historias de usuario en Epics</li>
+                <li>Iniciar un nuevo sprint</li>
+            </ul>
+
+            <img src="img/Mdos.png"  alt="Descripción breve de la imagen" class="img-responsive img-hero img-shadow">
+            <hr>
+
+            <h2 id="gestionCicloVida">2.1 Gestión del ciclo de vida de las aplicaciones</h2>
+            <p>Se dice que una aplicación se asemeja a un organismo vivo, y Mendix puede ayudarte en todas las etapas de su desarrollo, desde los primeros pasos hasta su finalización. Esto se denomina Gestión del Ciclo de Vida de la Aplicación (ALM). Se trata de un sistema integrado de personas, procesos y herramientas que guía el recorrido de una aplicación. Existen diversos marcos que describen este recorrido, que pueden variar según la empresa o la aplicación.</p>
+            
+            <h4>Ejemplo de una implementación de ALM</h4>
+            <p>Todas las fases, en el orden descrito a continuación, se representan como un bucle continuo:</p>
+            
+            <h5>Captura</h5>
+            <p>El ciclo de vida de la aplicación comienza aquí. Mendix facilita el proceso de ideación ofreciendo diversas funciones de colaboración. Por ejemplo, puedes usar Buzz para generar ideas con tus compañeros de equipo, hacer preguntas, crear una encuesta y tomar decisiones.</p>
+            
+            <h5>Desarrollar</h5>
+            <p>Luego, el equipo accede a Studio Pro. Mendix ofrece un sistema donde todos los miembros del equipo pueden colaborar entre sí. Sincroniza y controla el proceso de desarrollo de la aplicación mediante el Portal de Mendix y Team Server. Con el control de versiones, puedes integrar el trabajo de varios desarrolladores en una sola versión.</p>
+            
+            <h5>Desplegar</h5>
+            <p>Cuando la aplicación está lista para probarse o lanzarse, Mendix se encarga de la fase de implementación con un solo clic. Los usuarios pueden acceder directamente desde su móvil, portátil u otros dispositivos.</p>
+            
+            <h5>Iterar/Retroalimentación</h5>
+            <p>Una vez que acceden a ella, los usuarios pueden proporcionar comentarios directamente desde la aplicación. Los desarrolladores pueden ver y gestionar los comentarios en el Portal de Mendix. ¡Esto da inicio a una segunda fase de captura! El ciclo se repite según sea necesario hasta que la aplicación esté completa, lo que se denomina iteración.</p>
+            
+            <p>Mendix apoya a ALM porque desarrollar aplicaciones transformadoras a gran velocidad requiere experimentación rápida, iteraciones frecuentes y una estrecha colaboración entre la empresa y el departamento de TI. Mientras que muchas herramientas de desarrollo de aplicaciones se centran en la implementación, Mendix apoya cada etapa del ciclo. Reúne a equipos pequeños e interdisciplinarios y crea un lenguaje común entre la empresa y el departamento de TI.</p>
+
+            <hr>
+
+            <h2 id="casoUso">2.2 Nuestro caso de uso: LearnNow</h2>
+            
+            <h4>El rompecabezas</h4>
+            <p>Jimmy es el director de LearnNow, empresa que imparte diversas clases. Utiliza Excel para gestionar los cursos de formación que ofrece la empresa. A medida que LearnNow crece, resulta cada vez más difícil tener una visión general clara de todos los cursos y de los asistentes.</p>
+            
+            <h4>La solución</h4>
+            <p>Jimmy ha decidido usar una aplicación para llevar un registro de todo. Quiere poder registrar fácilmente a nuevos participantes, añadir nuevos cursos al sistema y programarlos rápidamente en su agenda. Los formadores también se beneficiarán de tener una visión clara de cuándo impartir cada clase.</p>
+            
+            <p>Durante el resto de este recorrido de aprendizaje, ¡ayudarás a Jimmy a crear la aplicación que sueña!</p>
+            
+            <p>Jimmy tiene un amigo que trabaja como Product Owner en una empresa de TI y otro que trabaja como diseñador de UX. Los llama para pedirles consejo y le recomiendan lo siguiente: trabajar con metodología ágil, crear una lista clara de requisitos e involucrar a un diseñador de UX desde el principio.</p>
+            
+            <p>Siguiendo este consejo, Jimmy empieza a trabajar en los requisitos de inmediato, y el diseñador de UX crea el diseño inicial. Sin embargo, no está muy seguro de cómo trabajar en Agile. Por suerte, Mendix está diseñado específicamente para trabajar en Agile y tú estás aquí para ayudarlo. Te pide que crees el proyecto por él. ¿Recuerdas las cuatro etapas de ALM de la lección anterior? Las necesitarás para empezar.</p>
+            
+            <h4 id="crearApp">2.2.1 Crear una nueva aplicación</h4>
+            <p>Es hora de crear tu proyecto de aplicación, para que puedas planificar el trabajo que debe realizarse y construir la aplicación.</p>
+            <ol>
+                <li>Descargue, instale y ejecute Studio Pro 10.0.0.</li>
+                <li>Haga clic en Crear nueva aplicación y seleccione el punto de inicio Aplicación web en blanco.</li>
+                <li>Haga clic en Usar este punto de partida y proporcione el nombre de la aplicación, una descripción y un ícono descriptivo.</li>
+                <li>¡Haga clic en Crear aplicación y espere a que Mendix haga su magia preparando su aplicación!</li>
+                <li>Una vez que la aplicación esté abierta en Studio Pro, visualice su aplicación en el Portal de Mendix haciendo clic en el botón Panel de proyecto en la parte superior derecha de Studio Pro (junto al ícono del carrito de compras).</li>
+                <li>Haz clic en el nombre de tu aplicación en el portal para ver el Buzz de la aplicación. Es como una cronología del desarrollo de la aplicación LearnNow Training Management. Ten en cuenta que es diferente del Buzz de la empresa en la parte superior de la pantalla. Si tienes compañeros que también trabajan con Mendix, puedes comunicarte con ellos en el Buzz de la empresa y ver qué aplicaciones han creado.</li>
+            </ol>
+            
+            <h4 id="explorarDescripcion">2.2.2 Explorar la descripción general</h4>
+            <p>A continuación puedes ver cómo se reflejan tres fases del diagrama de Gestión del ciclo de vida de la aplicación (que viste en la lección 2.1) en el Portal de Mendix.</p>
+            
+            <h5>Explora el Buzz</h5>
+            <p>Una vez creada tu aplicación, verás el Buzz del Proyecto. Es como una cronología del desarrollo de la aplicación de gestión de formación LearnNow. Es diferente del Buzz de la empresa. Si tienes compañeros que también trabajan con Mendix, puedes comunicarte con ellos en el Buzz de la empresa y ver qué aplicaciones han creado.</p>
+
+            <hr>
+
+            <h2 id="metodologia">2.3 Metodología del proyecto</h2>
+            <p>Durante muchos años, los desarrolladores de software utilizaron métodos definidos de trabajo y gestión de proyectos, como el método en cascada. Los requisitos se definían al inicio del proyecto y el trabajo se programaba a lo largo de un período más largo.</p>
+            
+            <p>Sin embargo, las necesidades del mercado cambian rápidamente y los requisitos del proyecto pueden complicarse fácilmente. Metodologías como Waterfall no pueden responder a los desafíos que surgen de manera oportuna. En 2012, Gartner publicó un estudio titulado "El fin de Waterfall tal como lo conocemos", que demuestra que cuanto mayor es la duración de un proyecto Waterfall, mayor es el riesgo.</p>
+            
+            <p>El desarrollo de aplicaciones transformadoras requiere experimentación rápida, iteración frecuente y una estrecha colaboración entre la empresa y el departamento de TI. La solución moderna a estos problemas se denomina desarrollo ágil. Con Agile, la productividad y los resultados del proyecto mejoran al priorizar la velocidad y, por supuesto, la agilidad.</p>
+            
+            <p>Ágil es un término general que abarca diversos enfoques de desarrollo de software iterativos e incrementales que utilizan múltiples ciclos de desarrollo cortos. Está diseñado para que todas las partes puedan proporcionar retroalimentación durante el desarrollo del software. Ejemplos de marcos ágiles incluyen Scrum, Kanban y Programación Extrema.</p>
+            
+            <p>Scrum es, sin duda, el método ágil más popular, y es con lo que Mendix esté diseñado. Scrum se basa en un ciclo de eventos, un flujo de trabajo y una definición clara de los roles del equipo.</p>
+
+            <hr>
+
+            <h2 id="roles">2.4 Roles de la aplicación</h2>
+            <p>En Scrum, es importante contar con equipos pequeños e interdisciplinarios. De esta manera, se logra una comunicación más efectiva, una documentación más sencilla y una transferencia de conocimiento más rápida.</p>
+            
+            <p>Cada proceso Scrum requiere un par de roles vitales para su éxito: el Dueño del Producto, el Scrum Master y el Equipo de Desarrollo. En conjunto, estos roles conforman el Equipo Scrum.</p>
+            
+            <h4>Roles de Scrum</h4>
+            
+            <h5>El propietario del producto</h5>
+            <p>Realiza un seguimiento de las expectativas de las partes interesadas y define la visión y los requisitos de la aplicación.</p>
+            
+            <h5>El Scrum Master</h5>
+            <p>Se asegura de que el equipo Scrum pueda trabajar según la metodología Scrum y se centra en optimizar los procesos dentro del equipo. Si el equipo se estanca debido a factores que escapan a su control, es responsabilidad del Scrum Master eliminar esos impedimentos.</p>
+            
+            <h5>El equipo de desarrollo</h5>
+            <p>Está formado por quienes crean la aplicación. Un equipo de Mendix App suele estar formado por dos o tres miembros, como ingenieros, diseñadores, arquitectos y testers.</p>
+            
+            <p>Todo el equipo Scrum trabaja en conjunto para garantizar el éxito del proyecto. Idealmente, se capacitan mutuamente para que el éxito del equipo no dependa de una sola persona. ¡El equipo Scrum se organiza para que las cosas sucedan!</p>
+
+            <hr>
+
+            <h2 id="construirEquipo">2.5 Construir un equipo en Mendix</h2>
+            <p>Ahora que ya conoces los diferentes roles en un equipo Scrum, veamos qué tipo de equipo necesita Jimmy. Jimmy se detiene un momento a pensar. Decide formar parejas con dos de sus compañeros. Los llama para confirmar su disponibilidad y disposición a colaborar. Ambos parecen entusiasmados, así que los invita a su proyecto de Mendix de inmediato.</p>
+            
+            <h4>Scrum en proyectos de Mendix</h4>
+            <p>Dentro de un proyecto de aplicación de Mendix, hay un par de roles de proyecto disponibles por defecto. En Mendix, los desarrolladores se denominan Ingenieros de Negocio.</p>
+            
+            <p>El Scrum Master suele tener la mayoría de los derechos administrativos dentro de la aplicación. En algunos equipos, hay un Scrum Master dedicado. Cuando el equipo es pequeño, uno de sus miembros suele asumir el rol de Scrum Master, además de ser desarrollador.</p>
+            
+            <p>También puedes contar con un Ingeniero/Tester de Rendimiento o un Operador de Aplicaciones. Estos pueden supervisar el correcto funcionamiento de la aplicación e implementar la última versión para actualizaciones. Sin embargo, no participan en el desarrollo de la aplicación. A las partes interesadas se les puede asignar el rol de Usuario Final, lo que les permitirá participar en la fase de ideación, pero no podrán editar la aplicación.</p>
+            
+            <p>También puedes agregar roles de proyecto adicionales o editar los existentes según tus preferencias y necesidades. Pero, por lo general, los roles predeterminados son suficientes.</p>
+            
+            <p>Puedes gestionar todo lo relacionado con tu equipo en la página Equipo del Portal de Mendix. Puedes invitar a nuevos miembros, eliminar a los existes y administrar los roles y permisos de cada uno.</p>
+            
+            <h4 id="invitarMiembros">2.5.1 Invita a miembros a tu aplicación</h4>
+            <p>Actualmente, eres el único miembro de tu proyecto. ¡Anímate a invitar a nuevos miembros a tu proyecto de app!</p>
+            
+            <p>Para ello, haga clic en Invitar nuevo miembro, el botón azul en la parte superior derecha, y siga estos pasos:</p>
+            <ol>
+                <li>Añade al menos una dirección de correo electrónico válida. Recuerda que solo se permiten direcciones de correo electrónico corporativas o educativas y que se enviará un correo electrónico de confirmación.</li>
+                <li>Tómate un momento para pensar:
+                    <ul>
+                        <li>¿Cuáles deberían ser los roles de los miembros del equipo que acabas de invitar?</li>
+                        <li>¿Quién debería poder hacer qué dentro de la aplicación?</li>
+                    </ul>
+                </li>
+                <li>Escribe el correo electrónico de la persona con la que deseas colaborar.</li>
+                <li>Seleccione un rol para el nuevo miembro del equipo y luego haga clic en Agregar.</li>
+                <li>Revisa que todos los datos que completaste sean correctos y luego haz clic en Enviar Invitaciones.</li>
+            </ol>
+            
+            <p>La invitación aparecerá en el buzón del invitado, así como en la pestaña "Invitaciones pendientes" de su pantalla de inicio del Portal de Mendix. Deberías poder ver las invitaciones que acabas de enviar en esta pestaña. Una vez que la acepte, podrás verla en la sección "Equipo" de tu proyecto de app y podrá acceder a la página de la app.</p>
+            
+            <p>¡Listo! ¡Tu equipo está listo para empezar!</p>
+
+            <hr>
+
+            <h2 id="historiasUsuario">2.6 Historias de usuario</h2>
+            <p>Ahora que ha configurado su equipo de proyecto, comencemos con la fase de captura.</p>
+            
+            <p>En resumen, se definen partes más grandes del trabajo de desarrollo en epopeyas. Las epopeyas contienen múltiples historias, y cada historia captura los requisitos específicos de la aplicación.</p>
+            
+            <p>¡Vamos a profundizar más!</p>
+            
+            <p>Una historia de usuario es una forma de traducir las necesidades de tus usuarios en elementos en los que puedes trabajar. Se presenta en forma de una oración que describe las necesidades y su contexto. Verás el formato de esta oración al final de la lección. El objetivo de las historias de usuario es decidir en qué se debe trabajar antes de comenzar; ¡debes evitar tener que rehacer el trabajo debido a cambios de último minuto! Las historias de usuario también se pueden agrupar en fragmentos aún más grandes llamados epopeyas, que contienen varias historias.</p>
+            
+            <p>Las nuevas historias de usuario se incorporarán al backlog del producto. El backlog del producto es una lista de tareas pendientes. Todos los miembros del equipo Scrum pueden añadir tareas al backlog del producto, pero es responsabilidad del Product Owner priorizarlas en la negociación con las partes interesadas.</p>
+            
+            <p>Al trabajar con Scrum, no se estiman plazos ni se asignan horas. ¿Por qué? Porque estas cosas ya están decididas y se tiene un plazo definido: ¡el sprint! Un sprint es un periodo fijo durante el cual el equipo intenta alcanzar un objetivo. En Scrum, los sprints suelen durar dos semanas. Los sprints permiten ciclos cortos de retroalimentación, lo que ayuda a lograr resultados rápidos.</p>
+            
+            <p>Por último, pero no menos importante, las epopeyas son una buena manera de organizar mejor tus historias. Desde cada epopeya, puedes añadir y eliminar historias de usuario, asignarles propietarios y consultar el progreso de las historias completadas.</p>
+            
+            <p>Analicemos con más detalle los elementos de un sprint. En el desarrollo tradicional, como el de cascada, se establecen los requisitos funcionales y luego se negocia el tiempo y los recursos necesarios para cumplirlos. Con las metodologías ágiles y orientadas al valor, el tiempo y los recursos se establecen. Lo que varía es el valor de las funcionalidades que se proporcionarán a los usuarios (en otras palabras, cuánto trabajo se puede realizar en el tiempo establecido con el equipo asignado). Si una historia de usuario no se puede completar al final de un sprint, simplemente se traslada al siguiente. Con esto en mente, los equipos trabajan primero en las historias de alto valor, y las funcionalidades menos importantes y deseables se completan más adelante, si el equipo aún tiene tiempo.</p>
+            
+            <p>Aquí hay tres cosas que debes tener en cuenta al crear una historia de usuario:</p>
+            <ol>
+                <li>¿Quién es el usuario final de mi aplicación? [tipo de usuario]</li>
+                <li>¿Qué debe hacer el usuario final? [valor comercial]</li>
+                <li>¿Cómo puedo ayudarles a hacer eso? [qué]</li>
+            </ol>
+            
+            <p>Luego, puedes usar esta sencilla plantilla de historia de usuario: Como [tipo de usuario], quiero [qué], para que [valor comercial].</p>
+
+            <h4>2.7 Historia de usuario de Jimmy</h4>
+            <p>Apliquemos esto a nuestra situación actual. Jimmy decidió crear una aplicación para su sistema de gestión de formación. ¿Cuáles serían las historias de usuario de este proyecto?</p>
+            
+            <h5>Tipo de usuario</h5>
+            <p>Primero, pensemos en sus usuarios. ¿Quién va a usar su aplicación? Bueno, la aplicación está creada principalmente para el propio Jimmy. Profesores y estudiantes también deberían poder ver partes de la aplicación.</p>
+            
+            <h5>Valor empresarial</h5>
+            <p>A continuación, ¿qué necesitan los usuarios finales?</p>
+            <ul>
+                <li>Jimmy quiere estar al tanto de las distintas capacitaciones que ofrece su empresa. Quiere mantener todas sus capacitaciones actualizadas. Quiere poder añadir nuevos cursos, asignarles profesores y programarlos a lo largo del tiempo. También quiere ver quién participa en cada curso y cuándo.</li>
+                <li>Los profesores quieren saber cuándo es la próxima clase que deben impartir, junto con una lista de los estudiantes que participan para prepararse adecuadamente. También quieren ver los datos de cada participante. En caso de que los participantes lleguen tarde, quieren poder contactarlos.</li>
+                <li>Los estudiantes quieren poder ver una descripción general de los cursos disponibles y cuándo están programados.</li>
+            </ul>
+            
+            <h5>Qué</h5>
+            <p>En función de los usuarios y sus necesidades, podemos pensar en qué debemos crear para ayudarles a satisfacerlas. Por ejemplo, ¿qué necesitaría un administrador para mantener sus capacitaciones actualizadas?</p>
+            <ul>
+                <li>Una visión general de todos los cursos de formación</li>
+                <li>Una opción para agregar, editar o eliminar cursos</li>
+                <li>Un calendario detallado de cuándo se realizará cada curso.</li>
+            </ul>
+            <p>¿Y qué necesitaría un profesor para contactar a los participantes que llegan tarde?</p>
+            <ul>
+                <li>La dirección de correo electrónico de cada participante</li>
+            </ul>
+            
+            <h5>Resultado</h5>
+            <p>Según los tipos de usuarios, los valores comerciales y las necesidades anteriores, podemos resumir las siguientes historias de usuarios para la aplicación de Jimmy:</p>
+            <ul>
+                <li>Como administrador, quiero poder agregar una nueva capacitación, para poder mantener mis capacitaciones actualizadas.</li>
+                <li>Como administrador, quiero poder editar una capacitación, para poder mantener mis capacitaciones actualizadas.</li>
+                <li>Como profesor, necesito poder ver la dirección de correo electrónico de cada participante, para poder enviarles sus certificados de participación.</li>
+            </ul>
+            <p>Averigüemos si hay alguna forma de agilizar este proceso.</p>
+
+            <hr>
+
+            <h2 id="wireframes">2.8 Crear un wireframe</h2>
+            <p>Al igual que las historias de usuario, un wireframe permite decidir en qué se trabajará antes de empezar. Es una forma visual y sencilla de diseñar las características básicas de la aplicación que se desea desarrollar. No importa el medio. Se puede hacer con una pizarra, un software de diseño o incluso una servilleta. Tampoco necesita ser detallado ni perfecto; solo necesita disipar la incertidumbre del diseño de la interfaz una vez que comienza el desarrollo.</p>
+            
+            <p>Jimmy y su equipo se reúnen y mantienen una animada conversación mientras dibujan wireframes. Debatir en grupo les ayuda a comprender mejor el propósito de la aplicación y los elementos más importantes que debe tener. Ahora saben exactamente qué hacer una vez que empiezan a crearla.</p>
+            
+            <p>La oficina suele ser un caos a veces, así que no quieren arriesgarse a que alguien tire su wireframe. Rápidamente le sacan una foto y la suben a la página de documentos de su proyecto de app. Así, pueden consultarla al crear la app.</p>
+            
+            <h4 id="crearWireframesInicio">2.8.1 Crea wireframes para tu página de inicio</h4>
+            <p>¡Es hora de ser creativo! Toma una hoja de papel y dóblala una vez horizontalmente y otra verticalmente para crear cuatro rectángulos. Ya viste cómo Jimmy y su equipo concibieron la aplicación. ¡Intenta crear cuatro diseños alternativos para la página de inicio! Después, piensa en lo siguiente:</p>
+            <ul>
+                <li>¿Cuáles son los elementos más importantes que debe tener la página de inicio?</li>
+                <li>¿Cuál es la forma más sencilla de lograrlo?</li>
+            </ul>
+            <p>Una vez que hayas terminado, ¡comparte tus diseños en el proyecto en la página Documentos para que los miembros de tu equipo también puedan verlos!</p>
+
+            <hr>
+
+            <h2 id="epicas">2.9 Épicas</h2>
+            <p>Una vez que haya creado un wireframe de su aplicación, tendrá una idea mucho mejor de lo que necesitan sus usuarios y de cómo se verá su aplicación.</p>
+            
+            <p>A continuación, deberás añadir las historias de usuario a tu aplicación mediante el enlace "Épicas". Desde allí, podrás crear historias y épicas, configurar tus sprints y gestionar tus archivos.</p>
+            
+            <p>Como se mencionó anteriormente, si gestiona sus proyectos con Jira y desea vincular su aplicación a las historias de usuario creadas y gestionadas allí, puede consultar esta documentación para configurar la integración de Jira con Mendix. (Existen algunos requisitos previos para ello, como tener una suscripción a Jira Software Cloud).</p>
+            
+            <p>En esta ruta de aprendizaje, utilizarás las epopeyas integradas de Mendix. Analicemos cada sección a fondo:</p>
+            
+            <h4>Junta</h4>
+            <p>Aquí puedes consultar el estado actual de tu Sprint Activo. De un vistazo, puedes ver la cantidad de historias en el tablero y quién está trabajando en qué. Las épicas han configurado cuatro carriles predeterminados para tu proyecto. Puedes agregar, editar o eliminar los carriles, excepto los carriles "Por hacer" y "Hecho"; estos dos son obligatorios.</p>
+            <p><strong>Nota:</strong> De forma predeterminada, el tablero no mostrará nada si no hay ningún sprint activo. Asegúrate de haber iniciado un sprint con historias para que funcionen con la página del tablero, lo que te permitirá mover las historias de usuario.</p>
+            
+            <h4>Planificación</h4>
+            <p>La página de Planificación es donde organizarás tu trabajo y refinarás o planificarás historias para los próximos sprints. La página de planificación consta de cuatro secciones:</p>
+            <ul>
+                <li><strong>Sprint activo</strong>, que incluye las historias que se muestran en su tablero.</li>
+                <li><strong>Próximo Sprint</strong>, que contiene historias refinadas y listas para ser elegidas para el próximo sprint.</li>
+                <li><strong>Refinamiento</strong>, que debe contener las historias que se asignarán en una sesión de refinamiento.</li>
+                <li><strong>Backlog</strong>, que contiene todas las historias de usuario que no encajan en ninguna de las otras tres categorías. Puede que estén sin refinar, en espera de algo o simplemente no se hayan movido a la categoría correcta.</li>
+            </ul>
+            <p><strong>Nota:</strong> Puedes elegir trabajar con diferentes metodologías ágiles. Las más populares son Scrum y Kanban, pero Mendix cuenta con funcionalidades que te permiten trabajar con cualquiera de ellas. Por ahora, usaremos Scrum porque es más adecuado para aplicaciones nuevas.</p>
+            
+            <h4>Épicas</h4>
+            <p>Clasificar tus historias de usuario en épicas es una buena manera de obtener una mejor visión general de las principales funcionalidades de tu proyecto. Desde cada épica, puedes añadir y eliminar historias de usuario, asignarles propietarios y consultar el progreso de las historias completadas.</p>
+            
+            <p>La forma de agrupar tus historias en epopeyas dependerá de cómo priorices la funcionalidad. Por ejemplo, si empiezas a desarrollar la parte solo para profesores, tendría sentido agrupar las epopeyas por tipo de usuario. Pero si primero creas una descripción general del curso y la usarán profesores, estudiantes y administradores, puede ser mejor agruparlas por funcionalidad. Recuerda que una epopeya debe tener un alcance relativamente fijo y siempre puedes crear una nueva para la siguiente iteración. De esta forma, será más fácil para el equipo realizar un seguimiento de su progreso y para que las partes interesadas tengan una buena visión general del valor entregado en cada sprint.</p>
+            
+            <h4>Archivo</h4>
+            <p>Una vez finalizado un sprint, todas las historias completadas se moverán al Archivo. El contenido de esa página no se puede editar y su función principal es seguir el progreso de una historia y saber qué sucedió durante su desarrollo y finalización.</p>
+
+            <hr>
+
+            <h2 id="agregarHistorias">2.10 Agregar historias de usuario</h2>
+            <p>Puedes crear una historia desde dos lugares en Épicas: desde la página del Tablero o desde la página de Planificación. Simplemente haz clic en el botón "Crear historia" en la barra de acciones superior derecha.</p>
+            
+            <p>Una vez que aparezca la ventana Crear historia, puedes agregar más detalles dándole un título y una descripción.</p>
+            
+            <p>Los puntos de la historia representan el esfuerzo necesario para completar esa historia de usuario. El proceso de definir la facilidad o dificultad de una historia de usuario se denomina refinamiento y se realiza antes de planificar cada sprint. Recomendamos usar la secuencia de Fibonacci para asignar puntos a las historias.</p>
+            
+            <p>Puedes desglosar aún más el trabajo necesario para la historia de usuario en tareas. De esta manera, los desarrolladores saben exactamente qué deben hacer para completar la historia.</p>
+            
+            <h4 id="agregarPrimeraHistoria">2.10.1 Añade tu primera historia de usuario</h4>
+            <p>¡Es hora de que lo intentes! Agrega una de las historias de usuario que definimos anteriormente. Usa los siguientes detalles:</p>
+            <ul>
+                <li><strong>Título:</strong> Como administrador, quiero importar mi lista de historias de usuario a Mendix, para poder ver y compartir el progreso con mi equipo.</li>
+                <li><strong>Tipo de historia:</strong> Reportaje</li>
+                <li><strong>Puntos de la historia:</strong> Agrega una estimación. ¿Cuánto esfuerzo crees que te llevará?</li>
+                <li><strong>Descripción:</strong> ¿Cómo describirías esta historia de usuario para que tu equipo entienda de qué se trata?</li>
+            </ul>
+            <p>Necesitaremos esa historia de usuario para la siguiente parte de la capacitación, ¡así que asegúrate de agregarla a tu lista de tareas pendientes!</p>
+            
+            <h4>Recursos disponibles para esta conferencia</h4>
+            <p>Historias de usuarios de Learn Now</p>
+            
+            <h4 id="importarHistorias">2.10.2 Importar historias de usuario</h4>
+            <p>Por lo general, cuando se trabaja en equipo, se agregan historias de usuario progresivamente a medida que se habla con una parte interesada o se reciben comentarios de los usuarios.</p>
+            
+            <p>En promedio, dedicarás aproximadamente una décima parte de tu tiempo de Sprint a refinar las historias de usuario. Sin embargo, es un tiempo bien invertido, ya que te ayuda a comprender mejor las necesidades de tus usuarios y cómo satisfacerlas.</p>
+            
+            <p>En esta ruta de aprendizaje, queremos enseñarte cómo desarrollar tu primera aplicación en Mendix rápidamente, por lo que no te pediremos que pases horas pensando y escribiendo todas esas historias de usuario.</p>
+            
+            <p>Arriba, puedes encontrar una sección de Recursos donde puedes descargar un archivo Excel con historias de usuario prediseñadas para la aplicación.</p>
+            
+            <ol>
+                <li>Descarga la hoja de Excel en la pestaña Recursos. Guárdala en tu computadora para que puedas encontrarla fácilmente.</li>
+                <li>Vaya al Portal de Mendix y haga clic en Planificación.</li>
+                <li>Haz clic en el menú de puntos suspensivos [· · ·] junto al botón Crear historia y selecciona Importar historias en el menú desplegable. Usa el archivo descargado de Recursos.</li>
+                <li>Una vez cargado el archivo, puedes verificar los cambios y asegurarte de que lo que estás importando esté bien.</li>
+                <li>Presione Continuar para aceptar que estas historias se importen a su proyecto.</li>
+            </ol>
+            <p>La siguiente captura de pantalla muestra cómo debería verse la página de Planificación. Todas las historias se han cargado y añadido a la sección de Trabajo Atrasado.</p>
+            
+            <p>¡En el próximo ejercicio crearás epopeyas y les agregarás tus historias!</p>
+            
+            <h4 id="crearEpopeyas">2.10.3 Crear epopeyas</h4>
+            <p>Las epopeyas permiten dividir las historias de usuario en categorías más amplias y agrupar las similares. Jimmy ha identificado tres fases en las historias que ha creado. Primero, quiere recrear lo que ya hace con las hojas de cálculo en una aplicación de Mendix. Esa funcionalidad básica ya será superior a la que hace ahora. Después, quiere aplicar la lógica de Mendix a las tareas tediosas o repetitivas que le dedican mucho tiempo para que la aplicación las realice. Finalmente, quiere que todos los datos sean correctos y estén protegidos.</p>
+            
+            <p>Abre la página de Épicas y crea tres nuevas Épicas:</p>
+            <ol>
+                <li>Funciones empresariales esenciales</li>
+                <li>Automatizaciones</li>
+                <li>Validación y seguridad</li>
+            </ol>
+            
+            <p>Así es como se ve la página de Épicas una vez que las agregas:</p>
+            
+            <p>Ahora regresa a la planificación y en las propiedades de cada User Story, asigna cada una a la Epic más relevante, como las imágenes a continuación.</p>
+            
+            <p>Así es como se ve la página de Planificación ahora:</p>
+            
+            <p>Captura de pantalla de la ventana emergente Historias de usuario con una epopeya seleccionada en el campo del menú desplegable Épica vinculada.</p>
+            
+            <p>¡Genial! En el siguiente ejercicio, crearás un nuevo sprint y le añadirás tus historias y epopeyas.</p>
+            
+            <h4 id="iniciarNuevoSprint">2.10.4 Iniciar un nuevo sprint</h4>
+            <p>Anteriormente, viste que la página Planificación está dividida en cuatro secciones: Sprint activo, Próximo sprint, Refinamiento y Backlog.</p>
+            
+            <p>Actualmente, las historias que importaste están en tu Backlog. Quieres que estén en tu Sprint Activo para que puedas verlas en tu Tablero. Para ello, debes moverlas a tu Próximo Sprint. Al comenzar un nuevo sprint, las historias se moverán automáticamente allí.</p>
+            
+            <ol>
+                <li>Mueva todas las historias de usuario del Backlog al Next Sprint.</li>
+                <li>Como Scrum Master, puedes iniciar un nuevo sprint y definir su duración. Haz clic en el botón de puntos suspensivos [...] junto al botón «Crear historia» en la esquina superior derecha y selecciona «Iniciar sprint». Tras definir el objetivo del sprint, tu equipo tendrá suficiente información para empezar a trabajar en historias de usuario refinadas.</li>
+            </ol>
+            
+            <p>Captura de pantalla de la página de inicio de sprint con el nombre de sprint sugerido: Crear la aplicación LearnNow.</p>
+            
+            <p><strong>Consejo:</strong> Aunque parezca increíble, lo más difícil de empezar un nuevo Sprint es encontrarle un nombre significativo. El nombre es importante, ya que puede ser una gran motivación para que el equipo trabaje hacia el objetivo del Sprint.</p>
+            
+            <p>Tras iniciar tu nuevo sprint, debería aparecer una nueva sección "Sprint Activo" en la parte superior de tu página de Planificación, que contiene las historias de usuario que tenías en la sección "Próximo Sprint". Esta sección "Sprint Activo" refleja las historias de usuario que tienes en tu página de Tablero.</p>
+            
+            <p><strong>Nota:</strong> Primero, debes finalizar el sprint en el que estabas trabajando antes de comenzar uno nuevo. Esto no debería ser aplicable por ahora, ya que es el primer sprint en el que estás trabajando. Si deseas hacerlo más adelante, puedes hacer clic en "Finalizar sprint". Recuerda que, al finalizar un sprint, se archivarán todas las historias completadas.</p>
+            
+            <h5>Editar un sprint</h5>
+            <p>Durante un sprint, el Scrum Master puede editarlo haciendo clic en el botón "Editar Sprint". Puede cambiar el nombre, la duración y el objetivo del sprint. Todos los usuarios pueden arrastrar y soltar historias al sprint en curso. Tenga en cuenta que, en un tablero tipo Scrum, no se recomienda agregar más historias a un sprint en curso, ya que podría cambiar el alcance del objetivo.</p>
+            
+            <p>La página del Tablero te muestra tu progreso hacia el objetivo de tu Sprint. Puedes ver qué historias de usuario aún no se han recogido, cuáles están en progreso y cuáles están terminadas. Puedes mover las historias de usuario de una columna a otra para indicar su estado.</p>
+
+            <hr>
+
+            <h2 id="resumen">2.11 Resumen</h2>
+            <p>En este módulo, aprendió más sobre cómo puede utilizar la plataforma Mendix para trabajar eficazmente con su equipo.</p>
+            
+            <p>¿No puedes esperar a empezar a trabajar en tu app? ¡Haz clic en el siguiente módulo para empezar a crearla!</p>
+
+            <hr>
+
+            <h2 id="preguntas">2.12 Comprobación de conocimientos</h2>
+            
+            <h4>Pregunta 1:</h4>
+            <p>Puedes crear una nueva aplicación desde el Portal Mendix.</p>
+            <ul>
+                <li>FALSO</li>
+                <li>Verdadero</li>
+            </ul>
+            
+            <h4>Pregunta 2:</h4>
+            <p>Si un equipo Scrum se estanca debido a cuestiones que están fuera de su control, ¿quién es responsable de eliminar esos impedimentos?</p>
+            <ul>
+                <li>El equipo de desarrollo</li>
+                <li>El gerente de proyecto</li>
+                <li>El Scrum Master</li>
+                <li>El propietario del producto</li>
+            </ul>
+            
+            <h4>Pregunta 3:</h4>
+            <p>Un factor crítico de éxito para las empresas que trabajan con Mendix es:</p>
+            <ul>
+                <li>Trabajar en pequeños equipos multifuncionales</li>
+                <li>Conociendo la programación orientada a objetos</li>
+                <li>Trabajar individualmente en proyectos dependiendo de la experiencia.</li>
+                <li>Implementación del enfoque de gestión de proyectos en cascada</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="modulos" class="py-5">
+        <div class="container">
+            <h2 class="mb-4">Continuar al siguiente módulo</h2>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                <div class="col">
+                    <button class="card h-100 border-primary w-100 text-start p-0 btn btn-outline-primary"
+                        onclick="location='ModuloTres.html'">
+                        <div class="card-body">
+                            <h5 class="card-title">Módulo 3 - Comience a crear su aplicación</h5>
+                            <p class="card-text">En este módulo, explorará cómo Mendix respalda la metodología Agile
+                                y permite la colaboración entre TI y el negocio.
+                            </p>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.x/dist/js/bootstrap.bundle.min.js"></script>
+
+    <footer class="py-4 bg-dark text-white">
+        <div class="container text-center">
+            <p>&copy; 2025 Mendix Academy · Todos los derechos reservados</p>
+            <p><a href="#" class="text-white me-3">Privacidad</a> <a href="#" class="text-white">Términos de uso</a></p>
+        </div>
+    </footer>
+</body>
+
+</html>
